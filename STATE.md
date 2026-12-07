@@ -1,6 +1,6 @@
 # Portfolio State
 
-**Generated:** 2026-12-06T11:11:24+00:00
+**Generated:** 2026-12-07T12:24:11+00:00
 **Source:** live GitHub API and code-compliance-auditor
 
 This file is machine-generated on a nightly schedule. Do not edit it by hand;
