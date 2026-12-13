@@ -225,7 +225,11 @@ def _headers() -> dict[str, str]:
 
 
 def list_repos(client: httpx.Client) -> list[str]:
-    """All public repo names, paginated."""
+    """Public repos that are this account's own work, paginated.
+
+    Forks are excluded: a fork of another project is not portfolio work, and
+    counting its workflows inflated the scheduled-agent total.
+    """
     names: list[str] = []
     page = 1
     while True:
@@ -237,7 +241,7 @@ def list_repos(client: httpx.Client) -> list[str]:
         batch = r.json()
         if not batch:
             break
-        names.extend(item["name"] for item in batch)
+        names.extend(item["name"] for item in batch if not item.get("fork"))
         if len(batch) < 100:
             break
         page += 1
