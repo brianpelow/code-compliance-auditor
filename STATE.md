@@ -1,6 +1,6 @@
 # Portfolio State
 
-**Generated:** 2026-12-13T13:19:09+00:00
+**Generated:** 2026-12-13T13:37:27+00:00
 **Source:** live GitHub API and code-compliance-auditor
 
 This file is machine-generated on a nightly schedule. Do not edit it by hand;
@@ -13,16 +13,17 @@ which is why it cannot drift the way a hand-maintained document does.
 
 | Metric | Value |
 |--------|-------|
-| Public repos | 45 |
-| Scheduled agents | 38 |
-| Audit average | 95.8/100 |
-| Grade distribution | 36 A, 8 B, 1 C |
+| Public repos | 44 |
+| Scheduled agents | 30 |
+| Audit average | 96.2/100 |
+| Grade distribution | 37 A, 7 B |
 | Live surfaces healthy | 5 of 5 checked |
 | Repos below B | 0 |
 
 ## Action items
 
-- **cve-bin-tool** is not in the category map. Add it to `CATEGORIES` in `src/auditor/state.py` and to the dashboard catalog.
+None. All surfaces checked and healthy, all repos categorized,
+no repo below grade B, all CI green.
 
 ## Repository catalog
 
@@ -127,14 +128,8 @@ which is why it cannot drift the way a hand-maintained document does.
 
 | Repo | Grade | Score | Findings |
 |------|-------|-------|----------|
-| brianpelow * | C | 84 | 6 |
+| brianpelow * | A | 95 | 3 |
 | brianpelow.github.io | B | 89 | 5 |
-
-### Uncategorized
-
-| Repo | Grade | Score | Findings |
-|------|-------|-------|----------|
-| cve-bin-tool | B | 87 | 7 |
 
 **\*** Structural exception:
 
