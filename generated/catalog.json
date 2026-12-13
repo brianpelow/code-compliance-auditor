@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:34:12+00:00",
+  "generated_at": "2026-12-13T17:18:14+00:00",
   "category_order": [
     "Technology strategy",
     "Control plane and governance",
@@ -495,6 +495,22 @@
         "sre"
       ],
       "language": "Python",
+      "archived": false
+    },
+    {
+      "name": "model-router",
+      "blurb": "Deterministic, replayable model routing. Policy decides, and every decision carries its proof.",
+      "category": "Uncategorized",
+      "topics": [
+        "ai-governance",
+        "aws",
+        "finops",
+        "llm",
+        "model-routing",
+        "platform-engineering",
+        "terraform"
+      ],
+      "language": "",
       "archived": false
     },
     {

@@ -1,6 +1,6 @@
 # Portfolio State
 
-**Generated:** 2026-12-13T14:31:02+00:00
+**Generated:** 2026-12-13T17:16:06+00:00
 **Source:** live GitHub API and code-compliance-auditor
 
 This file is machine-generated on a nightly schedule. Do not edit it by hand;
@@ -13,17 +13,17 @@ which is why it cannot drift the way a hand-maintained document does.
 
 | Metric | Value |
 |--------|-------|
-| Public repos | 44 |
+| Public repos | 45 |
 | Scheduled agents | 30 |
-| Audit average | 97.6/100 |
-| Grade distribution | 44 A |
+| Audit average | 97.2/100 |
+| Grade distribution | 44 A, 1 C |
 | Live surfaces healthy | 5 of 5 checked |
-| Repos below B | 0 |
+| Repos below B | 1 |
 
 ## Action items
 
-None. All surfaces checked and healthy, all repos categorized,
-no repo below grade B, all CI green.
+- **model-router** is not in the category map. Add it to `CATEGORIES` in `src/auditor/state.py` and to the dashboard catalog.
+- **model-router** scores 78/100 (grade C)
 
 ## Repository catalog
 
@@ -130,6 +130,12 @@ no repo below grade B, all CI green.
 |------|-------|-------|----------|
 | brianpelow * | A | 100 | 0 |
 | brianpelow.github.io | A | 97 | 1 |
+
+### Uncategorized
+
+| Repo | Grade | Score | Findings |
+|------|-------|-------|----------|
+| model-router | C | 78 | 7 |
 
 **\*** Structural exception:
 

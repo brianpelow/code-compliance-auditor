@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:31:02+00:00",
+  "generated_at": "2026-12-13T17:16:06+00:00",
   "scheduled_agents": 30,
   "ci_status": {
     "portfolio-assistant": "success",
@@ -210,6 +210,13 @@
       "grade": "A",
       "score": 98,
       "findings": 2,
+      "error": ""
+    },
+    {
+      "name": "model-router",
+      "grade": "C",
+      "score": 78,
+      "findings": 7,
       "error": ""
     },
     {

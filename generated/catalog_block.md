@@ -102,3 +102,9 @@
 | [brianpelow](https://github.com/brianpelow/brianpelow) | GitHub profile | A 100 |
 | [brianpelow.github.io](https://github.com/brianpelow/brianpelow.github.io) | Live platform engineering intelligence dashboard | A 97 |
 
+### Uncategorized
+
+| Repo | What it does | Audit |
+|------|--------------|-------|
+| [model-router](https://github.com/brianpelow/model-router) | Deterministic, replayable model routing. | C 78 |
+

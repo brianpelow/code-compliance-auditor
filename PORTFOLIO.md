@@ -2,8 +2,8 @@
 
 > Auto-generated manifest of every public repository. Regenerated nightly from the GitHub API by the portfolio's own catalog generator. Do not edit by hand; changes are overwritten on the next run.
 
-**Generated:** 2026-12-13T14:34:12+00:00  
-**Total public repositories:** 44
+**Generated:** 2026-12-13T17:18:14+00:00  
+**Total public repositories:** 45
 
 ---
 
@@ -129,6 +129,15 @@
 - **[brianpelow](https://github.com/brianpelow/brianpelow)** - GitHub profile
 - **[brianpelow.github.io](https://github.com/brianpelow/brianpelow.github.io)** - Live platform engineering intelligence dashboard  
   `dashboard` `fintech` `github-pages` `platform-engineering` `portfolio`
+
+## Uncategorized
+
+- **[model-router](https://github.com/brianpelow/model-router)** - Deterministic, replayable model routing. Policy decides, and every decision carries its proof.  
+  `ai-governance` `aws` `finops` `llm` `model-routing` `platform-engineering`
+
+---
+
+> **Note:** the following repos are not yet in the category map and appear under Uncategorized: model-router. Add them to CATEGORIES in state.py to file them.
 
 ---
 
