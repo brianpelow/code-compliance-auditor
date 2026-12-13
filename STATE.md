@@ -1,6 +1,6 @@
 # Portfolio State
 
-**Generated:** 2026-12-12T17:32:06+00:00
+**Generated:** 2026-12-13T13:10:33+00:00
 **Source:** live GitHub API and code-compliance-auditor
 
 This file is machine-generated on a nightly schedule. Do not edit it by hand;
@@ -14,7 +14,7 @@ which is why it cannot drift the way a hand-maintained document does.
 | Metric | Value |
 |--------|-------|
 | Public repos | 45 |
-| Scheduled agents | 37 |
+| Scheduled agents | 38 |
 | Audit average | 95.8/100 |
 | Grade distribution | 36 A, 8 B, 1 C |
 | Live surfaces healthy | 5 of 5 checked |
@@ -39,12 +39,12 @@ which is why it cannot drift the way a hand-maintained document does.
 
 | Repo | Grade | Score | Findings |
 |------|-------|-------|----------|
-| cab-automation | A | 96 | 2 |
+| cab-automation | A | 96 | 3 |
 | code-compliance-auditor | A | 93 | 2 |
 | compliance-chaos-engineer | A | 100 | 0 |
 | fintech-platform-reference * | B | 90 | 3 |
 | orbit-platform | A | 99 | 1 |
-| platform-conductor | A | 99 | 1 |
+| platform-conductor | A | 98 | 2 |
 | regulatory-change-impact-agent | A | 99 | 1 |
 
 ### Autonomous intelligence
@@ -62,7 +62,7 @@ which is why it cannot drift the way a hand-maintained document does.
 |------|-------|-------|----------|
 | ai-incident-war-room | B | 89 | 5 |
 | ai-model-autopsy | A | 99 | 2 |
-| DataPipelineAgent | A | 99 | 1 |
+| DataPipelineAgent | A | 98 | 2 |
 | IncidentPilot | A | 99 | 1 |
 
 ### Interactive tools
@@ -94,8 +94,8 @@ which is why it cannot drift the way a hand-maintained document does.
 
 | Repo | Grade | Score | Findings |
 |------|-------|-------|----------|
-| PlatformSLOBoard | A | 99 | 1 |
-| TeamHealthRadar | A | 98 | 2 |
+| PlatformSLOBoard | A | 98 | 2 |
+| TeamHealthRadar | A | 99 | 1 |
 | TechDebtLedger | A | 97 | 3 |
 
 ### Platform patterns
@@ -103,7 +103,7 @@ which is why it cannot drift the way a hand-maintained document does.
 | Repo | Grade | Score | Findings |
 |------|-------|-------|----------|
 | innersource-scorecard | A | 99 | 1 |
-| platform-maturity-model | A | 98 | 2 |
+| platform-maturity-model | A | 99 | 1 |
 | service-catalog-sync | A | 99 | 1 |
 
 ### Developer productivity
@@ -120,7 +120,7 @@ which is why it cannot drift the way a hand-maintained document does.
 | Repo | Grade | Score | Findings |
 |------|-------|-------|----------|
 | code-roast | A | 94 | 3 |
-| sports-analytics-for-engineers | A | 97 | 3 |
+| sports-analytics-for-engineers | A | 98 | 2 |
 | vibe-check-cli | A | 97 | 3 |
 
 ### Meta

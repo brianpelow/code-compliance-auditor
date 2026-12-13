@@ -1,26 +1,28 @@
 # Compliance Audit: brianpelow/platform-conductor
 
-**Grade:** A  |  **Score:** 99/100  |  **Date:** 2026-12-12
+**Grade:** A  |  **Score:** 98/100  |  **Date:** 2026-12-13
 
-brianpelow/platform-conductor scores 99/100 (grade A) across security (97), compliance (100), and technical debt (100). No critical or high-severity findings were detected. The highest-priority item is: No security policy.
+brianpelow/platform-conductor scores 98/100 (grade A) across security (97), compliance (100), and technical debt (97). No critical or high-severity findings were detected. The highest-priority item is: Deeply nested code.
 
 ## Scores
 
 | Agent | Score | Findings | Checks |
 |-------|-------|----------|--------|
 | SecurityAgent | 97/100 | 1 | 15 |
-| ComplianceAgent | 100/100 | 0 | 10 |
-| DebtAgent | 100/100 | 0 | 5 |
+| ComplianceAgent | 100/100 | 0 | 11 |
+| DebtAgent | 97/100 | 1 | 5 |
 
 ## Findings
 
 | Severity | Rule | Title | Path |
 |----------|------|-------|------|
+| low | DBT004 | Deeply nested code | `scripts/governance_report.py` |
 | low | SEC030 | No security policy | `-` |
 
 ## Fix first
 
-1. **No security policy** (low) -- Add SECURITY.md with a disclosure contact and response expectations.
+1. **Deeply nested code** (low) -- Extract helpers or use early returns to flatten control flow.
+2. **No security policy** (low) -- Add SECURITY.md with a disclosure contact and response expectations.
 
 ---
 

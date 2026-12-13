@@ -1,6 +1,6 @@
 # Compliance Audit: brianpelow/mcp-compliance-grc
 
-**Grade:** A  |  **Score:** 98/100  |  **Date:** 2026-12-12
+**Grade:** A  |  **Score:** 98/100  |  **Date:** 2026-12-13
 
 brianpelow/mcp-compliance-grc scores 98/100 (grade A) across security (97), compliance (100), and technical debt (97). No critical or high-severity findings were detected. The highest-priority item is: Deeply nested code.
 
@@ -9,14 +9,14 @@ brianpelow/mcp-compliance-grc scores 98/100 (grade A) across security (97), comp
 | Agent | Score | Findings | Checks |
 |-------|-------|----------|--------|
 | SecurityAgent | 97/100 | 1 | 15 |
-| ComplianceAgent | 100/100 | 0 | 10 |
+| ComplianceAgent | 100/100 | 0 | 11 |
 | DebtAgent | 97/100 | 1 | 5 |
 
 ## Findings
 
 | Severity | Rule | Title | Path |
 |----------|------|-------|------|
-| low | DBT004 | Deeply nested code | `src/mcpgrc/core/evidence.py` |
+| low | DBT004 | Deeply nested code | `src/mcpgrc/core/audit_trail.py` |
 | low | SEC030 | No security policy | `-` |
 
 ## Fix first
