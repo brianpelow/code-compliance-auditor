@@ -125,7 +125,7 @@ Do not use bullet points. Plain prose only."""
                 "Authorization": f"Bearer {api_key}",
             },
             json={
-                "model": "qwen/qwen3-8b:free",
+                "model": "openrouter/free",
                 "max_tokens": 300,
                 "transforms": ["middle-out"],
                 "messages": [{"role": "user", "content": prompt}],
