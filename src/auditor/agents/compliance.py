@@ -9,6 +9,9 @@ Only public standards are referenced. No organization-specific controls.
 from __future__ import annotations
 
 from auditor.models import AgentResult, Finding, RepoSnapshot, Severity, score_from_findings
+from auditor.agents.security import _is_rule_definition, _is_test_path
+from auditor.agents.superseded import BY_KEY as SUPERSEDED
+from auditor.agents.superseded import find_superseded
 from auditor.licenses import identify as identify_license
 
 CI_DIR = ".github/workflows"
@@ -32,6 +35,7 @@ class ComplianceAgent:
         checks += self._check_docs(snap, findings)
         checks += self._check_adrs(snap, findings)
         checks += self._check_archived(snap, findings)
+        checks += self._check_superseded_citations(snap, findings)
 
         return AgentResult(
             agent=self.name,
@@ -223,3 +227,36 @@ class ComplianceAgent:
                 )
             )
         return 1
+
+    def _check_superseded_citations(self, snap: RepoSnapshot, findings: list[Finding]) -> int:
+        """Regulatory guidance cited as current after it was rescinded.
+
+        Reads the README, source files and top-level Markdown. Test files and
+        rule definitions are skipped, as for every pattern rule (ADR 0003). A
+        line that also names the replacement, or says the item was superseded,
+        is a correction and is not flagged (ADR 0008).
+        """
+        scanned = {
+            path: text
+            for path, text in {**snap.files, **snap.docs}.items()
+            if not _is_test_path(path) and not _is_rule_definition(path)
+        }
+        for key, hits in find_superseded(scanned).items():
+            entry = SUPERSEDED[key]
+            where = ", ".join(f"{p}:{n}" for p, n in hits[:5])
+            more = f" and {len(hits) - 5} more" if len(hits) > 5 else ""
+            findings.append(
+                Finding(
+                    rule_id="CMP012",
+                    title=f"Cites superseded guidance: {entry.label}",
+                    severity=Severity.MEDIUM,
+                    detail=(
+                        f"{entry.label} stopped being current on {entry.superseded_on}. "
+                        f"Cited as current at {where}{more}. Source: {entry.source}"
+                    ),
+                    path=hits[0][0],
+                    remediation=f"Cite {entry.replaced_by}, or say the item was superseded.",
+                )
+            )
+        return 1
+

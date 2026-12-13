@@ -33,6 +33,7 @@ KEY_FILES = [
 ]
 
 MAX_SOURCE_FILES = 25
+MAX_DOC_FILES = 15
 SOURCE_SUFFIXES = (".py", ".js", ".ts", ".go", ".rb", ".java")
 
 SKIP_DIR_PARTS = (
@@ -95,6 +96,18 @@ def fetch_snapshot(owner: str, name: str, timeout: float = 20.0) -> RepoSnapshot
             content = _fetch_file(client, owner, name, path)
             if content is not None:
                 snap.files[path] = content
+
+        # Top-level Markdown, for the superseded-citation rule. Archived copies
+        # (for example versions/) are deliberately not read.
+        doc_paths = sorted(
+            p
+            for p in snap.paths
+            if "/" not in p and p.lower().endswith(".md") and p not in snap.files
+        )
+        for path in doc_paths[:MAX_DOC_FILES]:
+            content = _fetch_file(client, owner, name, path)
+            if content is not None:
+                snap.docs[path] = content
 
     return snap
 
