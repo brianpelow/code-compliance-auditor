@@ -39,3 +39,16 @@ jobs:
           git add reports/ STATE.md PORTFOLIO.md generated/
           git diff --staged --quiet || git commit -m "chore(agent): audit scorecard $(date -u +%Y-%m-%d)"
           git push
+
+  keepalive:
+    # GitHub disables a scheduled workflow after 60 days without repository
+    # activity. Re-enabling it through the API restarts that count on every
+    # run, so a quiet stretch cannot switch this schedule off.
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: Keep this schedule alive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow enable nightly.yml --repo "$GITHUB_REPOSITORY"
