@@ -2,7 +2,7 @@
 
 | Repo | What it does | Audit |
 |------|--------------|-------|
-| [ai-incident-war-room](https://github.com/brianpelow/ai-incident-war-room) | Live multi-agent AI incident simulation for regulated industries - five agents coordinate in real time to produce a complete incident response package | B 89 |
+| [ai-incident-war-room](https://github.com/brianpelow/ai-incident-war-room) | Live multi-agent AI incident simulation for regulated industries - five agents coordinate in real time to produce a complete incident response package | A 97 |
 | [ai-model-autopsy](https://github.com/brianpelow/ai-model-autopsy) | Agentic post-mortem investigator for AI failures. | A 99 |
 | [DataPipelineAgent](https://github.com/brianpelow/DataPipelineAgent) | Agentic ETL orchestrator - monitors data sources, detects schema drift, and auto-heals pipelines | A 98 |
 | [IncidentPilot](https://github.com/brianpelow/IncidentPilot) | Multi-agent incident response orchestrator - triage, escalation, runbook generation, and post-mortems with LangGraph | A 99 |
@@ -55,7 +55,7 @@
 |------|--------------|-------|
 | [ai-governance-framework](https://github.com/brianpelow/ai-governance-framework) | AI governance in regulated industries: the replay imperative - decision record architecture, model registry, and the four actors who will demand accountability | A 93 |
 | [engineering-operating-model](https://github.com/brianpelow/engineering-operating-model) | How I think about building and leading engineering organizations in regulated industries - team design, culture, career development, and operational excellence | A 93 |
-| [integrated-strategy](https://github.com/brianpelow/integrated-strategy) | The integrated strategy: how platform engineering, organizational design, and AI governance fit together - the entry point to a four-document body of work on winning the AI era in... | B 91 |
+| [integrated-strategy](https://github.com/brianpelow/integrated-strategy) | The integrated strategy: how platform engineering, organizational design, and AI governance fit together - the entry point to a four-document body of work on winning the AI era in... | A 97 |
 | [platform-engineering-thesis](https://github.com/brianpelow/platform-engineering-thesis) | A technology strategy thesis: where platform engineering and agentic AI intersect in regulated industries, 2026-2030 | A 93 |
 
 ### Control plane and governance
@@ -65,7 +65,7 @@
 | [cab-automation](https://github.com/brianpelow/cab-automation) | Change Advisory Board automation - AI-generated CAB packages, risk scoring, and deployment gates for regulated financial services | A 96 |
 | [code-compliance-auditor](https://github.com/brianpelow/code-compliance-auditor) | Deterministic multi-agent compliance auditor for GitHub repositories - security, compliance, and technical debt scoring with prioritized remediation | A 93 |
 | [compliance-chaos-engineer](https://github.com/brianpelow/compliance-chaos-engineer) | Chaos engineering for governance controls. | A 100 |
-| [fintech-platform-reference](https://github.com/brianpelow/fintech-platform-reference) | Reference architecture for a regulated fintech engineering platform - ADRs, system design, catalog definitions, and SLO specs | B 90 |
+| [fintech-platform-reference](https://github.com/brianpelow/fintech-platform-reference) | Reference architecture for a regulated fintech engineering platform - ADRs, system design, catalog definitions, and SLO specs | A 100 |
 | [orbit-platform](https://github.com/brianpelow/orbit-platform) | Production Services Control Plane - a 6-stage image build and deployment governance framework for regulated financial services | A 99 |
 | [platform-conductor](https://github.com/brianpelow/platform-conductor) | Meta-orchestrator for the brianpelow platform - coordinates agents, detects failures, and publishes weekly health summaries | A 98 |
 | [regulatory-change-impact-agent](https://github.com/brianpelow/regulatory-change-impact-agent) | Takes regulatory guidance, identifies affected systems, and produces a sequenced remediation plan - deterministic impact mapping for regulated engineering organizations | A 99 |
@@ -83,9 +83,9 @@
 
 | Repo | What it does | Audit |
 |------|--------------|-------|
-| [cto-interview-simulator](https://github.com/brianpelow/cto-interview-simulator) | An AI-powered CTO interview simulator - experience the interview before you sit down with the candidate | B 89 |
-| [platform-maturity-assessment](https://github.com/brianpelow/platform-maturity-assessment) | Interactive platform maturity assessment for engineering leaders - 6 domains, 20 questions, scored report with recommendations | B 89 |
-| [portfolio-assistant](https://github.com/brianpelow/portfolio-assistant) | AI-powered portfolio assistant - ask questions about the brianpelow engineering portfolio | B 89 |
+| [cto-interview-simulator](https://github.com/brianpelow/cto-interview-simulator) | An AI-powered CTO interview simulator - experience the interview before you sit down with the candidate | A 97 |
+| [platform-maturity-assessment](https://github.com/brianpelow/platform-maturity-assessment) | Interactive platform maturity assessment for engineering leaders - 6 domains, 20 questions, scored report with recommendations | A 97 |
+| [portfolio-assistant](https://github.com/brianpelow/portfolio-assistant) | AI-powered portfolio assistant - ask questions about the brianpelow engineering portfolio | A 97 |
 
 ### Just for fun
 
@@ -99,6 +99,6 @@
 
 | Repo | What it does | Audit |
 |------|--------------|-------|
-| [brianpelow](https://github.com/brianpelow/brianpelow) | GitHub profile | A 95 |
-| [brianpelow.github.io](https://github.com/brianpelow/brianpelow.github.io) | Live platform engineering intelligence dashboard | B 89 |
+| [brianpelow](https://github.com/brianpelow/brianpelow) | GitHub profile | B 92 |
+| [brianpelow.github.io](https://github.com/brianpelow/brianpelow.github.io) | Live platform engineering intelligence dashboard | A 97 |
 

@@ -1,6 +1,6 @@
 # Portfolio State
 
-**Generated:** 2026-12-13T13:37:27+00:00
+**Generated:** 2026-12-13T13:56:16+00:00
 **Source:** live GitHub API and code-compliance-auditor
 
 This file is machine-generated on a nightly schedule. Do not edit it by hand;
@@ -15,8 +15,8 @@ which is why it cannot drift the way a hand-maintained document does.
 |--------|-------|
 | Public repos | 44 |
 | Scheduled agents | 30 |
-| Audit average | 96.2/100 |
-| Grade distribution | 37 A, 7 B |
+| Audit average | 97.4/100 |
+| Grade distribution | 43 A, 1 B |
 | Live surfaces healthy | 5 of 5 checked |
 | Repos below B | 0 |
 
@@ -33,7 +33,7 @@ no repo below grade B, all CI green.
 |------|-------|-------|----------|
 | ai-governance-framework | A | 93 | 2 |
 | engineering-operating-model | A | 93 | 2 |
-| integrated-strategy | B | 91 | 3 |
+| integrated-strategy | A | 97 | 1 |
 | platform-engineering-thesis | A | 93 | 2 |
 
 ### Control plane and governance
@@ -43,7 +43,7 @@ no repo below grade B, all CI green.
 | cab-automation | A | 96 | 3 |
 | code-compliance-auditor | A | 93 | 2 |
 | compliance-chaos-engineer | A | 100 | 0 |
-| fintech-platform-reference * | B | 90 | 3 |
+| fintech-platform-reference * | A | 100 | 0 |
 | orbit-platform | A | 99 | 1 |
 | platform-conductor | A | 98 | 2 |
 | regulatory-change-impact-agent | A | 99 | 1 |
@@ -61,7 +61,7 @@ no repo below grade B, all CI green.
 
 | Repo | Grade | Score | Findings |
 |------|-------|-------|----------|
-| ai-incident-war-room | B | 89 | 5 |
+| ai-incident-war-room | A | 97 | 1 |
 | ai-model-autopsy | A | 99 | 2 |
 | DataPipelineAgent | A | 98 | 2 |
 | IncidentPilot | A | 99 | 1 |
@@ -70,9 +70,9 @@ no repo below grade B, all CI green.
 
 | Repo | Grade | Score | Findings |
 |------|-------|-------|----------|
-| cto-interview-simulator | B | 89 | 5 |
-| platform-maturity-assessment | B | 89 | 5 |
-| portfolio-assistant | B | 89 | 5 |
+| cto-interview-simulator | A | 97 | 1 |
+| platform-maturity-assessment | A | 97 | 1 |
+| portfolio-assistant | A | 97 | 1 |
 
 ### MCP servers
 
@@ -128,8 +128,8 @@ no repo below grade B, all CI green.
 
 | Repo | Grade | Score | Findings |
 |------|-------|-------|----------|
-| brianpelow * | A | 95 | 3 |
-| brianpelow.github.io | B | 89 | 5 |
+| brianpelow * | B | 92 | 4 |
+| brianpelow.github.io | A | 97 | 1 |
 
 **\*** Structural exception:
 

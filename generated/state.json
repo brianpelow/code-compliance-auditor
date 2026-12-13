@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:37:27+00:00",
+  "generated_at": "2026-12-13T13:56:16+00:00",
   "scheduled_agents": 30,
   "ci_status": {
     "portfolio-assistant": "success",
@@ -67,9 +67,9 @@
     },
     {
       "name": "ai-incident-war-room",
-      "grade": "B",
-      "score": 89,
-      "findings": 5,
+      "grade": "A",
+      "score": 97,
+      "findings": 1,
       "error": ""
     },
     {
@@ -88,16 +88,16 @@
     },
     {
       "name": "brianpelow",
-      "grade": "A",
-      "score": 95,
-      "findings": 3,
+      "grade": "B",
+      "score": 92,
+      "findings": 4,
       "error": ""
     },
     {
       "name": "brianpelow.github.io",
-      "grade": "B",
-      "score": 89,
-      "findings": 5,
+      "grade": "A",
+      "score": 97,
+      "findings": 1,
       "error": ""
     },
     {
@@ -130,9 +130,9 @@
     },
     {
       "name": "cto-interview-simulator",
-      "grade": "B",
-      "score": 89,
-      "findings": 5,
+      "grade": "A",
+      "score": 97,
+      "findings": 1,
       "error": ""
     },
     {
@@ -151,9 +151,9 @@
     },
     {
       "name": "fintech-platform-reference",
-      "grade": "B",
-      "score": 90,
-      "findings": 3,
+      "grade": "A",
+      "score": 100,
+      "findings": 0,
       "error": ""
     },
     {
@@ -172,9 +172,9 @@
     },
     {
       "name": "integrated-strategy",
-      "grade": "B",
-      "score": 91,
-      "findings": 3,
+      "grade": "A",
+      "score": 97,
+      "findings": 1,
       "error": ""
     },
     {
@@ -242,9 +242,9 @@
     },
     {
       "name": "platform-maturity-assessment",
-      "grade": "B",
-      "score": 89,
-      "findings": 5,
+      "grade": "A",
+      "score": 97,
+      "findings": 1,
       "error": ""
     },
     {
@@ -256,9 +256,9 @@
     },
     {
       "name": "portfolio-assistant",
-      "grade": "B",
-      "score": 89,
-      "findings": 5,
+      "grade": "A",
+      "score": 97,
+      "findings": 1,
       "error": ""
     },
     {
