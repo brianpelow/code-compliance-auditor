@@ -17,6 +17,8 @@ from datetime import datetime, timezone
 
 import httpx
 
+from auditor.github import api_get
+
 API = "https://api.github.com"
 OWNER = "brianpelow"
 
@@ -233,7 +235,8 @@ def list_repos(client: httpx.Client) -> list[str]:
     names: list[str] = []
     page = 1
     while True:
-        r = client.get(
+        r = api_get(
+            client,
             f"{API}/users/{OWNER}/repos",
             params={"type": "public", "per_page": 100, "page": page},
         )
@@ -253,7 +256,7 @@ def count_scheduled_agents(client: httpx.Client, repos: list[str]) -> int:
     total = 0
     for name in repos:
         try:
-            listing = client.get(f"{API}/repos/{OWNER}/{name}/contents/.github/workflows")
+            listing = api_get(client, f"{API}/repos/{OWNER}/{name}/contents/.github/workflows")
             if listing.status_code != 200:
                 continue
             entries = listing.json()
