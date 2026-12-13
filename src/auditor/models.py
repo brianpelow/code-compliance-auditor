@@ -64,6 +64,9 @@ class RepoSnapshot:
     name: str
     paths: list[str] = field(default_factory=list)
     files: dict[str, str] = field(default_factory=dict)
+    # Top-level Markdown documents, read only by the superseded-citation rule.
+    # Kept apart from `files` so prose does not feed code and debt rules.
+    docs: dict[str, str] = field(default_factory=dict)
     default_branch: str = "main"
     description: str = ""
     topics: list[str] = field(default_factory=list)

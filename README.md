@@ -32,7 +32,7 @@ The `--fail-under` flag makes this usable as a CI gate on your own repositories.
 | Agent | What it checks | Weight |
 |-------|---------------|--------|
 | `SecurityAgent` | Committed credentials, `eval`/`exec`, `shell=True`, string-built SQL, disabled TLS verification, bare excepts, untracked `.env` | 45% |
-| `ComplianceAgent` | CODEOWNERS, LICENSE, CI workflow, tests, README depth, CHANGELOG, CONTRIBUTING, ADRs | 35% |
+| `ComplianceAgent` | CODEOWNERS, LICENSE, CI workflow, tests, README depth, CHANGELOG, CONTRIBUTING, ADRs, superseded regulatory citations | 35% |
 | `DebtAgent` | TODO density, oversized files, deep nesting, unpinned dependencies, sparse type annotations | 20% |
 | `VerdictAgent` | Weighted score, letter grade, top-five prioritized remediation | -- |
 
@@ -59,6 +59,8 @@ Compliance rules map to widely published control expectations rather than any or
 - **Secure SDLC documentation** -- CONTRIBUTING, SECURITY.md, automated verification (PCI-DSS Requirement 6)
 
 Every rule is reconstructable from public sources.
+
+**Superseded regulatory citations (CMP012).** Flags text that still cites guidance after it was rescinded: SR 11-7, OCC Bulletins 2011-12, 2021-19 and 1997-24 (all replaced April 17, 2026 by SR 26-2 and OCC Bulletin 2026-13), and CFPB Circulars 2022-03 and 2023-03 (withdrawn May 12, 2025). Each entry in the table carries its date, replacement and source. A paragraph that names the replacement or says the item was superseded is a correction and is not flagged. This portfolio cited SR 11-7 as current for months after it was rescinded; this rule would have caught it. See [ADR 0008](./docs/adr/0008-superseded-regulatory-citations.md).
 
 ## Nightly scorecard
 
