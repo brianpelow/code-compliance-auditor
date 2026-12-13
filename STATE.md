@@ -1,6 +1,6 @@
 # Portfolio State
 
-**Generated:** 2026-12-13T13:56:16+00:00
+**Generated:** 2026-12-13T14:01:24+00:00
 **Source:** live GitHub API and code-compliance-auditor
 
 This file is machine-generated on a nightly schedule. Do not edit it by hand;
@@ -15,8 +15,8 @@ which is why it cannot drift the way a hand-maintained document does.
 |--------|-------|
 | Public repos | 44 |
 | Scheduled agents | 30 |
-| Audit average | 97.4/100 |
-| Grade distribution | 43 A, 1 B |
+| Audit average | 97.6/100 |
+| Grade distribution | 44 A |
 | Live surfaces healthy | 5 of 5 checked |
 | Repos below B | 0 |
 
@@ -128,7 +128,7 @@ no repo below grade B, all CI green.
 
 | Repo | Grade | Score | Findings |
 |------|-------|-------|----------|
-| brianpelow * | B | 92 | 4 |
+| brianpelow * | A | 100 | 0 |
 | brianpelow.github.io | A | 97 | 1 |
 
 **\*** Structural exception:

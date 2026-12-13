@@ -99,6 +99,6 @@
 
 | Repo | What it does | Audit |
 |------|--------------|-------|
-| [brianpelow](https://github.com/brianpelow/brianpelow) | GitHub profile | B 92 |
+| [brianpelow](https://github.com/brianpelow/brianpelow) | GitHub profile | A 100 |
 | [brianpelow.github.io](https://github.com/brianpelow/brianpelow.github.io) | Live platform engineering intelligence dashboard | A 97 |
 
