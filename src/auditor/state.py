@@ -39,6 +39,7 @@ CATEGORIES: dict[str, str] = {
     "regulatory-change-impact-agent": "Control plane and governance",
     "fintech-platform-reference": "Control plane and governance",
     "platform-conductor": "Control plane and governance",
+    "model-router": "Control plane and governance",
     # Autonomous intelligence
     "ai-regulation-tracker": "Autonomous intelligence",
     "dependency-sentinel": "Autonomous intelligence",
