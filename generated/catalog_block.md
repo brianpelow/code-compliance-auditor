@@ -66,6 +66,7 @@
 | [code-compliance-auditor](https://github.com/brianpelow/code-compliance-auditor) | Deterministic multi-agent compliance auditor for GitHub repositories - security, compliance, and technical debt scoring with prioritized remediation | A 93 |
 | [compliance-chaos-engineer](https://github.com/brianpelow/compliance-chaos-engineer) | Chaos engineering for governance controls. | A 100 |
 | [fintech-platform-reference](https://github.com/brianpelow/fintech-platform-reference) | Reference architecture for a regulated fintech engineering platform - ADRs, system design, catalog definitions, and SLO specs | A 100 |
+| [model-router](https://github.com/brianpelow/model-router) | Deterministic, replayable model routing. | A 99 |
 | [orbit-platform](https://github.com/brianpelow/orbit-platform) | Production Services Control Plane - a 6-stage image build and deployment governance framework for regulated financial services | A 99 |
 | [platform-conductor](https://github.com/brianpelow/platform-conductor) | Meta-orchestrator for the brianpelow platform - coordinates agents, detects failures, and publishes weekly health summaries | A 98 |
 | [regulatory-change-impact-agent](https://github.com/brianpelow/regulatory-change-impact-agent) | Takes regulatory guidance, identifies affected systems, and produces a sequenced remediation plan - deterministic impact mapping for regulated engineering organizations | A 99 |
@@ -101,10 +102,4 @@
 |------|--------------|-------|
 | [brianpelow](https://github.com/brianpelow/brianpelow) | GitHub profile | A 100 |
 | [brianpelow.github.io](https://github.com/brianpelow/brianpelow.github.io) | Live platform engineering intelligence dashboard | A 97 |
-
-### Uncategorized
-
-| Repo | What it does | Audit |
-|------|--------------|-------|
-| [model-router](https://github.com/brianpelow/model-router) | Deterministic, replayable model routing. | C 78 |
 
