@@ -1,6 +1,6 @@
 # Portfolio State
 
-**Generated:** 2026-12-26T09:15:54+00:00
+**Generated:** 2026-12-27T09:39:57+00:00
 **Source:** live GitHub API and code-compliance-auditor
 
 This file is machine-generated on a nightly schedule. Do not edit it by hand;
@@ -22,8 +22,7 @@ which is why it cannot drift the way a hand-maintained document does.
 
 ## Action items
 
-None. All surfaces checked and healthy, all repos categorized,
-no repo below grade B, all CI green.
+- **portfolio-assistant** CI is failure
 
 ## Repository catalog
 
@@ -155,7 +154,7 @@ no repo below grade B, all CI green.
 | brianpelow.github.io | success |
 | cto-interview-simulator | success |
 | platform-maturity-assessment | success |
-| portfolio-assistant | success |
+| portfolio-assistant | failure |
 
 ---
 
