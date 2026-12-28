@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T09:39:57+00:00",
+  "generated_at": "2026-12-28T10:38:22+00:00",
   "scheduled_agents": 32,
   "ci_status": {
-    "portfolio-assistant": "failure",
+    "portfolio-assistant": "success",
     "cto-interview-simulator": "success",
     "platform-maturity-assessment": "success",
     "ai-incident-war-room": "success",
