@@ -6,7 +6,6 @@ reason collection and rendering are separate modules.
 
 from __future__ import annotations
 
-
 from auditor.state import (
     CATEGORIES,
     CATEGORY_ORDER,
@@ -31,7 +30,7 @@ def surface(url: str = "https://example.com/", status: int | None = 200,
 def state(**kw) -> PortfolioState:
     base = dict(
         generated_at="2026-07-19T04:00:00+00:00",
-        repos=[repo("orbit-platform"), repo("cab-automation", score=96)],
+        repos=[repo("image-governance-pipeline"), repo("cab-automation", score=96)],
         surfaces=[surface()],
         scheduled_agents=24,
         ci_status={"portfolio-assistant": "success"},
@@ -43,7 +42,7 @@ def state(**kw) -> PortfolioState:
 # --- categorization -------------------------------------------------------
 
 def test_known_repo_categorized() -> None:
-    assert categorize("orbit-platform") == "Control plane and governance"
+    assert categorize("image-governance-pipeline") == "Control plane and governance"
 
 
 def test_strategy_repo_categorized() -> None:
@@ -97,7 +96,7 @@ def test_below_b_excludes_structural_exceptions() -> None:
 
 
 def test_uncategorized_listed() -> None:
-    s = state(repos=[repo("orbit-platform"), repo("mystery-repo")])
+    s = state(repos=[repo("image-governance-pipeline"), repo("mystery-repo")])
     assert s.uncategorized == ["mystery-repo"]
 
 
@@ -185,13 +184,13 @@ def test_render_flags_failed_audit() -> None:
 
 
 def test_render_groups_by_category() -> None:
-    out = render(state(repos=[repo("orbit-platform"), repo("integrated-strategy")]))
+    out = render(state(repos=[repo("image-governance-pipeline"), repo("integrated-strategy")]))
     assert "### Technology strategy" in out
     assert "### Control plane and governance" in out
 
 
 def test_render_orders_categories_consistently() -> None:
-    out = render(state(repos=[repo("orbit-platform"), repo("integrated-strategy")]))
+    out = render(state(repos=[repo("image-governance-pipeline"), repo("integrated-strategy")]))
     assert out.index("### Technology strategy") < out.index("### Control plane and governance")
 
 
@@ -212,7 +211,7 @@ def test_render_handles_empty_portfolio() -> None:
 
 def test_render_output_is_pure_ascii() -> None:
     """The generated file must obey the same encoding rule as every other surface."""
-    out = render(state(repos=[repo("orbit-platform"), repo("brianpelow", grade="C", score=76)]))
+    out = render(state(repos=[repo("image-governance-pipeline"), repo("brianpelow", grade="C", score=76)]))
     assert all(ord(c) < 128 for c in out)
 
 

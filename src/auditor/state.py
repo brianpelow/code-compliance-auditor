@@ -13,7 +13,7 @@ from __future__ import annotations
 
 import os
 from dataclasses import dataclass, field
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 import httpx
 
@@ -32,6 +32,8 @@ CATEGORIES: dict[str, str] = {
     "engineering-operating-model": "Technology strategy",
     "ai-governance-framework": "Technology strategy",
     # Control plane and governance
+    "image-governance-pipeline": "Control plane and governance",
+    # Its name on GitHub until the repository is renamed; remove afterwards.
     "orbit-platform": "Control plane and governance",
     "cab-automation": "Control plane and governance",
     "code-compliance-auditor": "Control plane and governance",
@@ -346,7 +348,7 @@ def latest_ci(client: httpx.Client, repo: str) -> str:
 
 def collect(audit_fn, timeout: float = 30.0) -> PortfolioState:
     """Gather live state. audit_fn is injected so tests can supply a stub."""
-    now = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
+    now = datetime.now(UTC).replace(microsecond=0).isoformat()
     state = PortfolioState(generated_at=now)
 
     with httpx.Client(timeout=timeout, headers=_headers(), follow_redirects=True) as client:

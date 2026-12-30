@@ -2,6 +2,25 @@
 
 ## [Unreleased]
 
+## 2026-12-30
+
+### Fixed
+- CMP009 accepted an ADR directory that held only a placeholder.
+- `scripts/audit_all.py` no longer runs commands through a shell.
+
+### Changed
+- CMP012 also flags PCI DSS v3.2.1 and v4.0, and ISO/IEC 27001:2013.
+
+### Added
+- CMP013: GitHub Actions not pinned to a commit.
+- CMP014: workflows without a token permissions block.
+- CMP015: no security policy.
+- CMP016: a Python project with no committed lock file.
+
+### Security
+- GitHub Actions are pinned to commit hashes, and workflows run with read-only tokens unless a job needs more.
+- The dependency lock file is committed, checked in CI and refreshed.
+
 ## [0.2.0] - 2026-12-13
 
 ### Added

@@ -6,7 +6,6 @@ the prose summary; it never creates, removes, or reweights a finding.
 
 from __future__ import annotations
 
-
 from auditor.models import (
     AgentResult,
     AuditReport,

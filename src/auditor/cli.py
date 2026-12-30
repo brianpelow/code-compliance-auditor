@@ -29,7 +29,7 @@ def main(
     """Audit a public GitHub repository."""
     try:
         report = audit_repo(repo)
-    except Exception as exc:  # noqa: BLE001 - surfaced to the user directly
+    except Exception as exc:
         console.print(f"[red]Audit failed:[/] {exc}")
         raise typer.Exit(code=2) from exc
 

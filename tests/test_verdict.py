@@ -1,12 +1,12 @@
 """Tests for verdict synthesis, orchestration, and rendering."""
 
+import pytest
+
 from auditor.github import parse_repo_arg
 from auditor.models import AgentResult, Finding, RepoSnapshot, Severity
 from auditor.orchestrator import audit_snapshot
 from auditor.render import render_markdown
 from auditor.verdict import build_report, compute_overall
-
-import pytest
 
 
 def result(name: str, score: int, findings: list[Finding] | None = None) -> AgentResult:
@@ -77,23 +77,23 @@ def test_markdown_contains_key_sections(clean_repo: RepoSnapshot) -> None:
 
 
 def test_parse_owner_name() -> None:
-    assert parse_repo_arg("brianpelow/orbit-platform") == ("brianpelow", "orbit-platform")
+    assert parse_repo_arg("brianpelow/image-governance-pipeline") == ("brianpelow", "image-governance-pipeline")
 
 
 def test_parse_full_url() -> None:
-    assert parse_repo_arg("https://github.com/brianpelow/orbit-platform") == (
+    assert parse_repo_arg("https://github.com/brianpelow/image-governance-pipeline") == (
         "brianpelow",
-        "orbit-platform",
+        "image-governance-pipeline",
     )
 
 
 def test_parse_url_with_git_suffix() -> None:
-    assert parse_repo_arg("https://github.com/brianpelow/orbit-platform.git") == (
+    assert parse_repo_arg("https://github.com/brianpelow/image-governance-pipeline.git") == (
         "brianpelow",
-        "orbit-platform",
+        "image-governance-pipeline",
     )
 
 
 def test_parse_rejects_bare_name() -> None:
     with pytest.raises(ValueError):
-        parse_repo_arg("orbit-platform")
+        parse_repo_arg("image-governance-pipeline")

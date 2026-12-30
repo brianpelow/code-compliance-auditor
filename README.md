@@ -21,7 +21,7 @@ Works with no credentials. A `GITHUB_TOKEN` only raises the API rate limit. An `
 
 ```bash
 uv run audit brianpelow/orbit-platform --markdown
-uv run audit brianpelow/orbit-platform --out reports/orbit.md
+uv run audit brianpelow/orbit-platform --out reports/images.md
 uv run audit brianpelow/orbit-platform --fail-under 80   # exits 1 below threshold
 ```
 
@@ -60,7 +60,9 @@ Compliance rules map to widely published control expectations rather than any or
 
 Every rule is reconstructable from public sources.
 
-**Superseded regulatory citations (CMP012).** Flags text that still cites guidance after it was rescinded: SR 11-7, OCC Bulletins 2011-12, 2021-19 and 1997-24 (all replaced April 17, 2026 by SR 26-2 and OCC Bulletin 2026-13), and CFPB Circulars 2022-03 and 2023-03 (withdrawn May 12, 2025). Each entry in the table carries its date, replacement and source. A paragraph that names the replacement or says the item was superseded is a correction and is not flagged. This portfolio cited SR 11-7 as current for months after it was rescinded; this rule would have caught it. See [ADR 0008](./docs/adr/0008-superseded-regulatory-citations.md).
+**Supply chain (CMP013 to CMP016).** Flags actions not pinned to a commit, workflows without a `permissions` block, a missing security policy, and Python dependencies with no committed lock file. See [ADR 0009](./docs/adr/0009-supply-chain-rules.md).
+
+**Superseded citations (CMP012).** Flags text that still cites a standard or guidance after it was replaced: PCI DSS v3.2.1 and v4.0 (replaced by v4.0.1), ISO/IEC 27001:2013 (replaced by the 2022 edition), SR 11-7, OCC Bulletins 2011-12, 2021-19 and 1997-24 (all replaced April 17, 2026 by SR 26-2 and OCC Bulletin 2026-13), and CFPB Circulars 2022-03 and 2023-03 (withdrawn May 12, 2025). Each entry in the table carries its date, replacement and source. A paragraph that names the replacement or says the item was superseded is a correction and is not flagged. This portfolio cited SR 11-7 as current for months after it was rescinded; this rule would have caught it. See [ADR 0008](./docs/adr/0008-superseded-regulatory-citations.md).
 
 ## Nightly scorecard
 

@@ -15,9 +15,9 @@ Same discipline as the state generator:
 
 from __future__ import annotations
 
-from dataclasses import dataclass, field
 import unicodedata
-from datetime import datetime, timezone
+from dataclasses import dataclass, field
+from datetime import UTC, datetime
 
 import httpx
 
@@ -113,7 +113,7 @@ def _fetch_repo_meta(client: httpx.Client, owner: str, name: str) -> RepoEntry:
 
 def collect(owner: str = "brianpelow", timeout: float = 30.0) -> Catalog:
     """Discover every repo and gather its catalog metadata."""
-    generated = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
+    generated = datetime.now(UTC).replace(microsecond=0).isoformat()
     catalog = Catalog(generated_at=generated)
     with httpx.Client(timeout=timeout) as client:
         names = list_repos(client)
