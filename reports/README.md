@@ -5,7 +5,7 @@
 | Repository | Grade | Score | Report |
 |------------|-------|-------|--------|
 | brianpelow/IncidentPilot | A | 99/100 | [report](./IncidentPilot.md) |
-| brianpelow/orbit-platform | A | 99/100 | [report](./orbit-platform.md) |
+| brianpelow/image-governance-pipeline | A | 99/100 | [report](./image-governance-pipeline.md) |
 | brianpelow/mcp-compliance-grc | A | 98/100 | [report](./mcp-compliance-grc.md) |
 | brianpelow/platform-conductor | A | 98/100 | [report](./platform-conductor.md) |
 | brianpelow/cab-automation | A | 96/100 | [report](./cab-automation.md) |

@@ -1,8 +1,8 @@
-# Compliance Audit: brianpelow/orbit-platform
+# Compliance Audit: brianpelow/image-governance-pipeline
 
 **Grade:** A  |  **Score:** 99/100  |  **Date:** 2026-12-30
 
-brianpelow/orbit-platform scores 99/100 (grade A) across security (97), compliance (100), and technical debt (100). No critical or high-severity findings were detected. The highest-priority item is: No security policy.
+brianpelow/image-governance-pipeline scores 99/100 (grade A) across security (97), compliance (100), and technical debt (100). No critical or high-severity findings were detected. The highest-priority item is: No security policy.
 
 ## Scores
 

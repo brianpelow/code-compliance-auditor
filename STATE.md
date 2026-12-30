@@ -45,7 +45,7 @@ no repo below grade B, all CI green.
 | compliance-chaos-engineer | A | 100 | 0 |
 | fintech-platform-reference * | A | 100 | 0 |
 | model-router | A | 99 | 2 |
-| orbit-platform | A | 99 | 1 |
+| image-governance-pipeline | A | 99 | 1 |
 | platform-conductor | A | 98 | 2 |
 | regulatory-change-impact-agent | A | 99 | 1 |
 

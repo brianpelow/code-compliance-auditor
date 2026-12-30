@@ -514,7 +514,7 @@
       "archived": false
     },
     {
-      "name": "orbit-platform",
+      "name": "image-governance-pipeline",
       "blurb": "Production Services Control Plane - a 6-stage image build and deployment governance framework for regulated financial services",
       "category": "Control plane and governance",
       "topics": [

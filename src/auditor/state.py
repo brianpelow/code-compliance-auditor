@@ -33,8 +33,6 @@ CATEGORIES: dict[str, str] = {
     "ai-governance-framework": "Technology strategy",
     # Control plane and governance
     "image-governance-pipeline": "Control plane and governance",
-    # Its name on GitHub until the repository is renamed; remove afterwards.
-    "orbit-platform": "Control plane and governance",
     "cab-automation": "Control plane and governance",
     "code-compliance-auditor": "Control plane and governance",
     "compliance-chaos-engineer": "Control plane and governance",

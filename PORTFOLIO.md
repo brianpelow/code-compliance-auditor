@@ -30,7 +30,7 @@
   `adr` `architecture` `ffiec` `fintech` `pci-dss` `platform-engineering`
 - **[model-router](https://github.com/brianpelow/model-router)** - Deterministic, replayable model routing. Policy decides, and every decision carries its proof.  
   `ai-governance` `aws` `finops` `llm` `model-routing` `platform-engineering`
-- **[orbit-platform](https://github.com/brianpelow/orbit-platform)** - Production Services Control Plane - a 6-stage image build and deployment governance framework for regulated financial services  
+- **[image-governance-pipeline](https://github.com/brianpelow/image-governance-pipeline)** - Production Services Control Plane - a 6-stage image build and deployment governance framework for regulated financial services  
   `control-plane` `fintech` `governance` `opa` `platform-engineering` `policy-engine`
 - **[platform-conductor](https://github.com/brianpelow/platform-conductor)** - Meta-orchestrator for the brianpelow platform - coordinates agents, detects failures, and publishes weekly health summaries  
   `agents` `autonomous` `fintech` `github-actions` `orchestration` `platform-engineering`
