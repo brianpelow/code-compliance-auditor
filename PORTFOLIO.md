@@ -2,7 +2,7 @@
 
 > Auto-generated manifest of every public repository. Regenerated nightly from the GitHub API by the portfolio's own catalog generator. Do not edit by hand; changes are overwritten on the next run.
 
-**Generated:** 2026-12-30T17:02:36+00:00  
+**Generated:** 2026-12-30T17:28:14+00:00  
 **Total public repositories:** 46
 
 ---
@@ -20,6 +20,7 @@
 
 ## Control plane and governance
 
+- **[agent-exam-readiness](https://github.com/brianpelow/agent-exam-readiness)** - Deterministic exam-readiness check for bank AI agents. Declared risk tiers, evidence gaps, no LLM.
 - **[cab-automation](https://github.com/brianpelow/cab-automation)** - Change Advisory Board automation - AI-generated CAB packages, risk scoring, and deployment gates for regulated financial services  
   `cab` `change-management` `fintech` `governance` `pci-dss` `platform-engineering`
 - **[code-compliance-auditor](https://github.com/brianpelow/code-compliance-auditor)** - Deterministic multi-agent compliance auditor for GitHub repositories - security, compliance, and technical debt scoring with prioritized remediation  
@@ -57,7 +58,7 @@
 - **[DataPipelineAgent](https://github.com/brianpelow/DataPipelineAgent)** - Monitors data sources, detects schema drift and quality failures, and proposes the fix for each pipeline.  
   `agents` `data-pipeline` `etl` `fintech` `platform-engineering` `python`
 - **[IncidentPilot](https://github.com/brianpelow/IncidentPilot)** - Rule-based incident triage, routing, runbook lookup and post-mortem drafting, run as a chain of small agents.  
-  `ai-agents` `fintech` `incident-response` `langgraph` `platform-engineering` `python`
+  `ai-agents` `fintech` `incident-response` `platform-engineering` `python` `sre`
 
 ## Interactive tools
 
@@ -131,14 +132,6 @@
 - **[brianpelow](https://github.com/brianpelow/brianpelow)** - GitHub profile
 - **[brianpelow.github.io](https://github.com/brianpelow/brianpelow.github.io)** - Live platform engineering intelligence dashboard  
   `dashboard` `fintech` `github-pages` `platform-engineering` `portfolio`
-
-## Uncategorized
-
-- **[agent-exam-readiness](https://github.com/brianpelow/agent-exam-readiness)** - Deterministic exam-readiness check for bank AI agents. Declared risk tiers, evidence gaps, no LLM.
-
----
-
-> **Note:** the following repos are not yet in the category map and appear under Uncategorized: agent-exam-readiness. Add them to CATEGORIES in state.py to file them.
 
 ---
 

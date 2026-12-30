@@ -1,6 +1,6 @@
 # Portfolio State
 
-**Generated:** 2026-12-30T17:01:04+00:00
+**Generated:** 2026-12-30T17:26:05+00:00
 **Source:** live GitHub API and code-compliance-auditor
 
 This file is machine-generated on a nightly schedule. Do not edit it by hand;
@@ -15,14 +15,15 @@ which is why it cannot drift the way a hand-maintained document does.
 |--------|-------|
 | Public repos | 46 |
 | Scheduled agents | 32 |
-| Audit average | 98.3/100 |
-| Grade distribution | 43 A, 3 B |
+| Audit average | 99.1/100 |
+| Grade distribution | 46 A |
 | Live surfaces healthy | 5 of 5 checked |
 | Repos below B | 0 |
 
 ## Action items
 
-- **agent-exam-readiness** is not in the category map. Add it to `CATEGORIES` in `src/auditor/state.py` and to the dashboard catalog.
+None. All surfaces checked and healthy, all repos categorized,
+no repo below grade B, all CI green.
 
 ## Repository catalog
 
@@ -30,15 +31,16 @@ which is why it cannot drift the way a hand-maintained document does.
 
 | Repo | Grade | Score | Findings |
 |------|-------|-------|----------|
-| ai-governance-framework | B | 86 | 6 |
-| engineering-operating-model | B | 86 | 6 |
-| integrated-strategy | A | 93 | 3 |
-| platform-engineering-thesis | B | 86 | 6 |
+| ai-governance-framework | A | 95 | 1 |
+| engineering-operating-model | A | 95 | 1 |
+| integrated-strategy | A | 100 | 0 |
+| platform-engineering-thesis | A | 95 | 1 |
 
 ### Control plane and governance
 
 | Repo | Grade | Score | Findings |
 |------|-------|-------|----------|
+| agent-exam-readiness | A | 97 | 4 |
 | cab-automation | A | 100 | 0 |
 | code-compliance-auditor | A | 99 | 1 |
 | compliance-chaos-engineer | A | 100 | 0 |
@@ -81,7 +83,7 @@ which is why it cannot drift the way a hand-maintained document does.
 | mcp-compliance-grc | A | 99 | 1 |
 | mcp-developer-portal | A | 100 | 0 |
 | mcp-evidence-ledger | A | 99 | 2 |
-| mcp-governance-gateway | A | 96 | 3 |
+| mcp-governance-gateway | A | 99 | 1 |
 | mcp-incident-intel | A | 100 | 0 |
 
 ### Observability
@@ -130,12 +132,6 @@ which is why it cannot drift the way a hand-maintained document does.
 |------|-------|-------|----------|
 | brianpelow * | A | 100 | 0 |
 | brianpelow.github.io | A | 100 | 0 |
-
-### Uncategorized
-
-| Repo | Grade | Score | Findings |
-|------|-------|-------|----------|
-| agent-exam-readiness | A | 98 | 2 |
 
 **\*** Structural exception:
 

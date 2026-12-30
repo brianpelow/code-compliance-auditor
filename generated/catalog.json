@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:02:36+00:00",
+  "generated_at": "2026-12-30T17:28:14+00:00",
   "category_order": [
     "Technology strategy",
     "Control plane and governance",
@@ -70,7 +70,6 @@
         "ai-agents",
         "fintech",
         "incident-response",
-        "langgraph",
         "platform-engineering",
         "python",
         "sre"
@@ -130,7 +129,7 @@
     {
       "name": "agent-exam-readiness",
       "blurb": "Deterministic exam-readiness check for bank AI agents. Declared risk tiers, evidence gaps, no LLM.",
-      "category": "Uncategorized",
+      "category": "Control plane and governance",
       "topics": [],
       "language": "Python",
       "archived": false

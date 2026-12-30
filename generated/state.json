@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:01:04+00:00",
+  "generated_at": "2026-12-30T17:26:05+00:00",
   "scheduled_agents": 32,
   "ci_status": {
     "portfolio-assistant": "success",
@@ -54,8 +54,8 @@
     {
       "name": "agent-exam-readiness",
       "grade": "A",
-      "score": 98,
-      "findings": 2,
+      "score": 97,
+      "findings": 4,
       "error": ""
     },
     {
@@ -67,9 +67,9 @@
     },
     {
       "name": "ai-governance-framework",
-      "grade": "B",
-      "score": 86,
-      "findings": 6,
+      "grade": "A",
+      "score": 95,
+      "findings": 1,
       "error": ""
     },
     {
@@ -151,9 +151,9 @@
     },
     {
       "name": "engineering-operating-model",
-      "grade": "B",
-      "score": 86,
-      "findings": 6,
+      "grade": "A",
+      "score": 95,
+      "findings": 1,
       "error": ""
     },
     {
@@ -187,8 +187,8 @@
     {
       "name": "integrated-strategy",
       "grade": "A",
-      "score": 93,
-      "findings": 3,
+      "score": 100,
+      "findings": 0,
       "error": ""
     },
     {
@@ -215,8 +215,8 @@
     {
       "name": "mcp-governance-gateway",
       "grade": "A",
-      "score": 96,
-      "findings": 3,
+      "score": 99,
+      "findings": 1,
       "error": ""
     },
     {
@@ -249,9 +249,9 @@
     },
     {
       "name": "platform-engineering-thesis",
-      "grade": "B",
-      "score": 86,
-      "findings": 6,
+      "grade": "A",
+      "score": 95,
+      "findings": 1,
       "error": ""
     },
     {

@@ -14,7 +14,7 @@
 | [mcp-compliance-grc](https://github.com/brianpelow/mcp-compliance-grc) | MCP server for GRC workflows - maps controls to code evidence and drafts compliance narratives | A 99 |
 | [mcp-developer-portal](https://github.com/brianpelow/mcp-developer-portal) | MCP server wrapping Backstage - query service catalog, fetch TechDocs, and scaffold services via AI agents | A 100 |
 | [mcp-evidence-ledger](https://github.com/brianpelow/mcp-evidence-ledger) | MCP server providing an append-only, hash-chained evidence ledger for agent actions. | A 99 |
-| [mcp-governance-gateway](https://github.com/brianpelow/mcp-governance-gateway) | Write-path MCP server: every governance action routes through a deterministic policy engine and produces an immutable, hash-sealed decision record. | A 96 |
+| [mcp-governance-gateway](https://github.com/brianpelow/mcp-governance-gateway) | Write-path MCP server: every governance action routes through a deterministic policy engine and produces an immutable, hash-sealed decision record. | A 99 |
 | [mcp-incident-intel](https://github.com/brianpelow/mcp-incident-intel) | MCP server wiring PagerDuty, Dynatrace, and runbook context for AI-driven incident response | A 100 |
 
 ### Observability
@@ -53,15 +53,16 @@
 
 | Repo | What it does | Audit |
 |------|--------------|-------|
-| [ai-governance-framework](https://github.com/brianpelow/ai-governance-framework) | AI governance in regulated industries: the replay imperative - decision record architecture, model registry, and the four actors who will demand accountability | B 86 |
-| [engineering-operating-model](https://github.com/brianpelow/engineering-operating-model) | How I think about building and leading engineering organizations in regulated industries - team design, culture, career development, and operational excellence | B 86 |
-| [integrated-strategy](https://github.com/brianpelow/integrated-strategy) | The integrated strategy: how platform engineering, organizational design, and AI governance fit together - the entry point to a four-document body of work on winning the AI era in... | A 93 |
-| [platform-engineering-thesis](https://github.com/brianpelow/platform-engineering-thesis) | A technology strategy thesis: where platform engineering and agentic AI intersect in regulated industries, 2026-2030 | B 86 |
+| [ai-governance-framework](https://github.com/brianpelow/ai-governance-framework) | AI governance in regulated industries: the replay imperative - decision record architecture, model registry, and the four actors who will demand accountability | A 95 |
+| [engineering-operating-model](https://github.com/brianpelow/engineering-operating-model) | How I think about building and leading engineering organizations in regulated industries - team design, culture, career development, and operational excellence | A 95 |
+| [integrated-strategy](https://github.com/brianpelow/integrated-strategy) | The integrated strategy: how platform engineering, organizational design, and AI governance fit together - the entry point to a four-document body of work on winning the AI era in... | A 100 |
+| [platform-engineering-thesis](https://github.com/brianpelow/platform-engineering-thesis) | A technology strategy thesis: where platform engineering and agentic AI intersect in regulated industries, 2026-2030 | A 95 |
 
 ### Control plane and governance
 
 | Repo | What it does | Audit |
 |------|--------------|-------|
+| [agent-exam-readiness](https://github.com/brianpelow/agent-exam-readiness) | Deterministic exam-readiness check for bank AI agents. | A 97 |
 | [cab-automation](https://github.com/brianpelow/cab-automation) | Change Advisory Board automation - AI-generated CAB packages, risk scoring, and deployment gates for regulated financial services | A 100 |
 | [code-compliance-auditor](https://github.com/brianpelow/code-compliance-auditor) | Deterministic multi-agent compliance auditor for GitHub repositories - security, compliance, and technical debt scoring with prioritized remediation | A 99 |
 | [compliance-chaos-engineer](https://github.com/brianpelow/compliance-chaos-engineer) | Chaos engineering for governance controls. | A 100 |
@@ -102,10 +103,4 @@
 |------|--------------|-------|
 | [brianpelow](https://github.com/brianpelow/brianpelow) | GitHub profile | A 100 |
 | [brianpelow.github.io](https://github.com/brianpelow/brianpelow.github.io) | Live platform engineering intelligence dashboard | A 100 |
-
-### Uncategorized
-
-| Repo | What it does | Audit |
-|------|--------------|-------|
-| [agent-exam-readiness](https://github.com/brianpelow/agent-exam-readiness) | Deterministic exam-readiness check for bank AI agents. | A 98 |
 
