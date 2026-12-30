@@ -1,6 +1,6 @@
 # Portfolio State
 
-**Generated:** 2026-12-30T16:39:59+00:00
+**Generated:** 2026-12-30T16:56:15+00:00
 **Source:** live GitHub API and code-compliance-auditor
 
 This file is machine-generated on a nightly schedule. Do not edit it by hand;
@@ -15,15 +15,14 @@ which is why it cannot drift the way a hand-maintained document does.
 |--------|-------|
 | Public repos | 46 |
 | Scheduled agents | 32 |
-| Audit average | 97.8/100 |
-| Grade distribution | 42 A, 3 B, 1 C |
+| Audit average | 98.3/100 |
+| Grade distribution | 43 A, 3 B |
 | Live surfaces healthy | 5 of 5 checked |
-| Repos below B | 1 |
+| Repos below B | 0 |
 
 ## Action items
 
 - **agent-exam-readiness** is not in the category map. Add it to `CATEGORIES` in `src/auditor/state.py` and to the dashboard catalog.
-- **agent-exam-readiness** scores 76/100 (grade C)
 
 ## Repository catalog
 
@@ -44,8 +43,8 @@ which is why it cannot drift the way a hand-maintained document does.
 | code-compliance-auditor | A | 99 | 1 |
 | compliance-chaos-engineer | A | 100 | 0 |
 | fintech-platform-reference * | A | 100 | 0 |
+| image-governance-pipeline | A | 100 | 0 |
 | model-router | A | 99 | 2 |
-| orbit-platform | A | 100 | 0 |
 | platform-conductor | A | 99 | 1 |
 | regulatory-change-impact-agent | A | 99 | 1 |
 
@@ -136,7 +135,7 @@ which is why it cannot drift the way a hand-maintained document does.
 
 | Repo | Grade | Score | Findings |
 |------|-------|-------|----------|
-| agent-exam-readiness | C | 76 | 9 |
+| agent-exam-readiness | A | 98 | 2 |
 
 **\*** Structural exception:
 

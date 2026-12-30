@@ -2,7 +2,7 @@
 
 > Auto-generated manifest of every public repository. Regenerated nightly from the GitHub API by the portfolio's own catalog generator. Do not edit by hand; changes are overwritten on the next run.
 
-**Generated:** 2026-12-30T16:41:31+00:00  
+**Generated:** 2026-12-30T16:58:46+00:00  
 **Total public repositories:** 46
 
 ---
@@ -28,10 +28,10 @@
   `chaos-engineering` `compliance` `fintech` `governance` `python` `regulated-industries`
 - **[fintech-platform-reference](https://github.com/brianpelow/fintech-platform-reference)** - Reference architecture for a regulated fintech engineering platform - ADRs, system design, catalog definitions, and SLO specs  
   `adr` `architecture` `ffiec` `fintech` `pci-dss` `platform-engineering`
+- **[image-governance-pipeline](https://github.com/brianpelow/image-governance-pipeline)** - Reference design for policy-gated image builds: a service registry, Open Policy Agent rules and a build validator that fail closed.  
+  `control-plane` `fintech` `governance` `opa` `platform-engineering` `policy-engine`
 - **[model-router](https://github.com/brianpelow/model-router)** - Deterministic, replayable model routing. Policy decides, and every decision carries its proof.  
   `ai-governance` `aws` `finops` `llm` `model-routing` `platform-engineering`
-- **[orbit-platform](https://github.com/brianpelow/orbit-platform)** - Production Services Control Plane - a 6-stage image build and deployment governance framework for regulated financial services  
-  `control-plane` `fintech` `governance` `opa` `platform-engineering` `policy-engine`
 - **[platform-conductor](https://github.com/brianpelow/platform-conductor)** - Meta-orchestrator for the brianpelow platform - coordinates agents, detects failures, and publishes weekly health summaries  
   `agents` `autonomous` `fintech` `github-actions` `orchestration` `platform-engineering`
 - **[regulatory-change-impact-agent](https://github.com/brianpelow/regulatory-change-impact-agent)** - Takes regulatory guidance, identifies affected systems, and produces a sequenced remediation plan - deterministic impact mapping for regulated engineering organizations  

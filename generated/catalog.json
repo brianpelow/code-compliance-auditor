@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:41:31+00:00",
+  "generated_at": "2026-12-30T16:58:46+00:00",
   "category_order": [
     "Technology strategy",
     "Control plane and governance",
@@ -132,7 +132,7 @@
       "blurb": "Deterministic exam-readiness check for bank AI agents. Declared risk tiers, evidence gaps, no LLM.",
       "category": "Uncategorized",
       "topics": [],
-      "language": "",
+      "language": "Python",
       "archived": false
     },
     {
@@ -392,6 +392,22 @@
       "archived": false
     },
     {
+      "name": "image-governance-pipeline",
+      "blurb": "Reference design for policy-gated image builds: a service registry, Open Policy Agent rules and a build validator that fail closed.",
+      "category": "Control plane and governance",
+      "topics": [
+        "control-plane",
+        "fintech",
+        "governance",
+        "opa",
+        "platform-engineering",
+        "policy-engine",
+        "python"
+      ],
+      "language": "Python",
+      "archived": false
+    },
+    {
       "name": "innersource-scorecard",
       "blurb": "Inner-source health scorecard - grades repos on discoverability, documentation, contribution friction, and adoption",
       "category": "Platform patterns",
@@ -517,22 +533,6 @@
         "model-routing",
         "platform-engineering",
         "terraform"
-      ],
-      "language": "Python",
-      "archived": false
-    },
-    {
-      "name": "orbit-platform",
-      "blurb": "Production Services Control Plane - a 6-stage image build and deployment governance framework for regulated financial services",
-      "category": "Control plane and governance",
-      "topics": [
-        "control-plane",
-        "fintech",
-        "governance",
-        "opa",
-        "platform-engineering",
-        "policy-engine",
-        "python"
       ],
       "language": "Python",
       "archived": false

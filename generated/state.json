@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:39:59+00:00",
+  "generated_at": "2026-12-30T16:56:15+00:00",
   "scheduled_agents": 32,
   "ci_status": {
     "portfolio-assistant": "success",
@@ -53,9 +53,9 @@
     },
     {
       "name": "agent-exam-readiness",
-      "grade": "C",
-      "score": 76,
-      "findings": 9,
+      "grade": "A",
+      "score": 98,
+      "findings": 2,
       "error": ""
     },
     {
@@ -171,6 +171,13 @@
       "error": ""
     },
     {
+      "name": "image-governance-pipeline",
+      "grade": "A",
+      "score": 100,
+      "findings": 0,
+      "error": ""
+    },
+    {
       "name": "innersource-scorecard",
       "grade": "A",
       "score": 100,
@@ -224,13 +231,6 @@
       "grade": "A",
       "score": 99,
       "findings": 2,
-      "error": ""
-    },
-    {
-      "name": "orbit-platform",
-      "grade": "A",
-      "score": 100,
-      "findings": 0,
       "error": ""
     },
     {
