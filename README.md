@@ -14,15 +14,15 @@ An optional language model writes the executive summary. It never creates, remov
 
 ```bash
 uv sync
-uv run audit brianpelow/orbit-platform
+uv run audit brianpelow/image-governance-pipeline
 ```
 
 Works with no credentials. A `GITHUB_TOKEN` only raises the API rate limit. An `OPENROUTER_API_KEY` only enables the prose summary.
 
 ```bash
-uv run audit brianpelow/orbit-platform --markdown
-uv run audit brianpelow/orbit-platform --out reports/images.md
-uv run audit brianpelow/orbit-platform --fail-under 80   # exits 1 below threshold
+uv run audit brianpelow/image-governance-pipeline --markdown
+uv run audit brianpelow/image-governance-pipeline --out reports/images.md
+uv run audit brianpelow/image-governance-pipeline --fail-under 80   # exits 1 below threshold
 ```
 
 The `--fail-under` flag makes this usable as a CI gate on your own repositories.
@@ -72,7 +72,7 @@ A scheduled agent audits a set of repositories every night and commits the resul
 
 | Repo | What it is |
 |------|-----------|
-| [orbit-platform](https://github.com/brianpelow/orbit-platform) | The control plane that enforces these standards at deploy time |
+| [image-governance-pipeline](https://github.com/brianpelow/image-governance-pipeline) | The control plane that enforces these standards at deploy time |
 | [cab-automation](https://github.com/brianpelow/cab-automation) | Change advisory automation with risk scoring |
 | [platform-maturity-assessment](https://github.com/brianpelow/platform-maturity-assessment) | Organization-level maturity scoring across six domains |
 
