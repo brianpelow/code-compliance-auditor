@@ -1,6 +1,6 @@
 # Portfolio State
 
-**Generated:** 2026-12-30T10:07:18+00:00
+**Generated:** 2026-12-30T16:39:59+00:00
 **Source:** live GitHub API and code-compliance-auditor
 
 This file is machine-generated on a nightly schedule. Do not edit it by hand;
@@ -13,17 +13,17 @@ which is why it cannot drift the way a hand-maintained document does.
 
 | Metric | Value |
 |--------|-------|
-| Public repos | 45 |
+| Public repos | 46 |
 | Scheduled agents | 32 |
-| Audit average | 97.6/100 |
-| Grade distribution | 45 A |
+| Audit average | 97.8/100 |
+| Grade distribution | 42 A, 3 B, 1 C |
 | Live surfaces healthy | 5 of 5 checked |
-| Repos below B | 0 |
+| Repos below B | 1 |
 
 ## Action items
 
-None. All surfaces checked and healthy, all repos categorized,
-no repo below grade B, all CI green.
+- **agent-exam-readiness** is not in the category map. Add it to `CATEGORIES` in `src/auditor/state.py` and to the dashboard catalog.
+- **agent-exam-readiness** scores 76/100 (grade C)
 
 ## Repository catalog
 
@@ -31,106 +31,112 @@ no repo below grade B, all CI green.
 
 | Repo | Grade | Score | Findings |
 |------|-------|-------|----------|
-| ai-governance-framework | A | 93 | 2 |
-| engineering-operating-model | A | 93 | 2 |
-| integrated-strategy | A | 97 | 1 |
-| platform-engineering-thesis | A | 93 | 2 |
+| ai-governance-framework | B | 86 | 6 |
+| engineering-operating-model | B | 86 | 6 |
+| integrated-strategy | A | 93 | 3 |
+| platform-engineering-thesis | B | 86 | 6 |
 
 ### Control plane and governance
 
 | Repo | Grade | Score | Findings |
 |------|-------|-------|----------|
-| cab-automation | A | 96 | 3 |
-| code-compliance-auditor | A | 93 | 2 |
+| cab-automation | A | 100 | 0 |
+| code-compliance-auditor | A | 99 | 1 |
 | compliance-chaos-engineer | A | 100 | 0 |
 | fintech-platform-reference * | A | 100 | 0 |
 | model-router | A | 99 | 2 |
-| orbit-platform | A | 99 | 1 |
-| platform-conductor | A | 98 | 2 |
+| orbit-platform | A | 100 | 0 |
+| platform-conductor | A | 99 | 1 |
 | regulatory-change-impact-agent | A | 99 | 1 |
 
 ### Autonomous intelligence
 
 | Repo | Grade | Score | Findings |
 |------|-------|-------|----------|
-| ai-regulation-tracker | A | 96 | 3 |
-| BoardroomBrief | A | 98 | 2 |
+| ai-regulation-tracker | A | 99 | 1 |
+| BoardroomBrief | A | 99 | 1 |
 | dependency-sentinel | A | 99 | 1 |
-| weekly-platform-intelligence | A | 96 | 3 |
+| weekly-platform-intelligence | A | 99 | 1 |
 
 ### Agentic systems
 
 | Repo | Grade | Score | Findings |
 |------|-------|-------|----------|
-| ai-incident-war-room | A | 97 | 1 |
+| ai-incident-war-room | A | 100 | 0 |
 | ai-model-autopsy | A | 99 | 2 |
-| DataPipelineAgent | A | 98 | 2 |
-| IncidentPilot | A | 99 | 1 |
+| DataPipelineAgent | A | 99 | 1 |
+| IncidentPilot | A | 100 | 0 |
 
 ### Interactive tools
 
 | Repo | Grade | Score | Findings |
 |------|-------|-------|----------|
-| cto-interview-simulator | A | 97 | 1 |
-| platform-maturity-assessment | A | 97 | 1 |
-| portfolio-assistant | A | 97 | 1 |
+| cto-interview-simulator | A | 100 | 0 |
+| platform-maturity-assessment | A | 100 | 0 |
+| portfolio-assistant | A | 100 | 0 |
 
 ### MCP servers
 
 | Repo | Grade | Score | Findings |
 |------|-------|-------|----------|
-| mcp-compliance-grc | A | 98 | 2 |
-| mcp-developer-portal | A | 98 | 2 |
+| mcp-compliance-grc | A | 99 | 1 |
+| mcp-developer-portal | A | 100 | 0 |
 | mcp-evidence-ledger | A | 99 | 2 |
-| mcp-governance-gateway | A | 99 | 1 |
-| mcp-incident-intel | A | 98 | 2 |
+| mcp-governance-gateway | A | 96 | 3 |
+| mcp-incident-intel | A | 100 | 0 |
 
 ### Observability
 
 | Repo | Grade | Score | Findings |
 |------|-------|-------|----------|
-| genai-trace-conformance | A | 99 | 1 |
+| genai-trace-conformance | A | 99 | 2 |
 | otel-pipeline-workbench | A | 99 | 1 |
 
 ### Engineering metrics
 
 | Repo | Grade | Score | Findings |
 |------|-------|-------|----------|
-| PlatformSLOBoard | A | 98 | 2 |
-| TeamHealthRadar | A | 99 | 1 |
-| TechDebtLedger | A | 97 | 3 |
+| PlatformSLOBoard | A | 99 | 1 |
+| TeamHealthRadar | A | 100 | 0 |
+| TechDebtLedger | A | 99 | 2 |
 
 ### Platform patterns
 
 | Repo | Grade | Score | Findings |
 |------|-------|-------|----------|
-| innersource-scorecard | A | 99 | 1 |
-| platform-maturity-model | A | 99 | 1 |
-| service-catalog-sync | A | 99 | 1 |
+| innersource-scorecard | A | 100 | 0 |
+| platform-maturity-model | A | 100 | 0 |
+| service-catalog-sync | A | 100 | 0 |
 
 ### Developer productivity
 
 | Repo | Grade | Score | Findings |
 |------|-------|-------|----------|
 | ai-authorship-ledger | A | 99 | 2 |
-| pr-autopilot | A | 98 | 2 |
-| repoforge | A | 98 | 2 |
-| runbook-gen | A | 99 | 1 |
+| pr-autopilot | A | 100 | 0 |
+| repoforge | A | 99 | 1 |
+| runbook-gen | A | 100 | 0 |
 
 ### Just for fun
 
 | Repo | Grade | Score | Findings |
 |------|-------|-------|----------|
-| code-roast | A | 94 | 3 |
-| sports-analytics-for-engineers | A | 98 | 2 |
-| vibe-check-cli | A | 97 | 3 |
+| code-roast | A | 97 | 1 |
+| sports-analytics-for-engineers | A | 100 | 0 |
+| vibe-check-cli | A | 99 | 1 |
 
 ### Meta
 
 | Repo | Grade | Score | Findings |
 |------|-------|-------|----------|
 | brianpelow * | A | 100 | 0 |
-| brianpelow.github.io | A | 97 | 1 |
+| brianpelow.github.io | A | 100 | 0 |
+
+### Uncategorized
+
+| Repo | Grade | Score | Findings |
+|------|-------|-------|----------|
+| agent-exam-readiness | C | 76 | 9 |
 
 **\*** Structural exception:
 

@@ -2,8 +2,8 @@
 
 > Auto-generated manifest of every public repository. Regenerated nightly from the GitHub API by the portfolio's own catalog generator. Do not edit by hand; changes are overwritten on the next run.
 
-**Generated:** 2026-12-30T10:08:53+00:00  
-**Total public repositories:** 45
+**Generated:** 2026-12-30T16:41:31+00:00  
+**Total public repositories:** 46
 
 ---
 
@@ -39,7 +39,7 @@
 
 ## Autonomous intelligence
 
-- **[ai-regulation-tracker](https://github.com/brianpelow/ai-regulation-tracker)** - Nightly agent monitoring OCC, FCA, ECB, FFIEC, CFPB, and EU AI Act feeds for AI-relevant regulatory developments - published daily to GitHub Discussions  
+- **[ai-regulation-tracker](https://github.com/brianpelow/ai-regulation-tracker)** - Nightly agent that reads OCC, Federal Reserve, CFPB, FDIC, SEC, FCA and ECB feeds, plus EU AI Act news, and publishes a digest to GitHub Discussions.  
   `ai-governance` `autonomous` `compliance` `eu-ai-act` `fca` `fintech`
 - **[BoardroomBrief](https://github.com/brianpelow/BoardroomBrief)** - Autonomous weekly engineering brief generator - pulls GitHub, JIRA, and incident data into exec-ready narratives  
   `agents` `ai-agents` `autonomous` `engineering-metrics` `executive-reporting` `fintech`
@@ -54,9 +54,9 @@
   `ai-governance` `fintech` `incident-response` `interactive` `model-risk` `multi-agent`
 - **[ai-model-autopsy](https://github.com/brianpelow/ai-model-autopsy)** - Agentic post-mortem investigator for AI failures. Deterministic governance analysis with a live LLM-written narrative that never alters a finding.  
   `agentic-ai` `ai-governance` `incident-analysis` `llm` `openrouter` `post-mortem`
-- **[DataPipelineAgent](https://github.com/brianpelow/DataPipelineAgent)** - Agentic ETL orchestrator - monitors data sources, detects schema drift, and auto-heals pipelines  
+- **[DataPipelineAgent](https://github.com/brianpelow/DataPipelineAgent)** - Monitors data sources, detects schema drift and quality failures, and proposes the fix for each pipeline.  
   `agents` `data-pipeline` `etl` `fintech` `platform-engineering` `python`
-- **[IncidentPilot](https://github.com/brianpelow/IncidentPilot)** - Multi-agent incident response orchestrator - triage, escalation, runbook generation, and post-mortems with LangGraph  
+- **[IncidentPilot](https://github.com/brianpelow/IncidentPilot)** - Rule-based incident triage, routing, runbook lookup and post-mortem drafting, run as a chain of small agents.  
   `ai-agents` `fintech` `incident-response` `langgraph` `platform-engineering` `python`
 
 ## Interactive tools
@@ -121,7 +121,7 @@
 
 - **[code-roast](https://github.com/brianpelow/code-roast)** - Paste any code and get it brutally but lovingly roasted by a senior engineer who has seen things  
   `cli` `code-review` `developer-tools` `fun` `llm` `python`
-- **[sports-analytics-for-engineers](https://github.com/brianpelow/sports-analytics-for-engineers)** - DORA metrics for sports teams - deployment frequency, change failure rate, and MTTR applied to your favorite teams  
+- **[sports-analytics-for-engineers](https://github.com/brianpelow/sports-analytics-for-engineers)** - DORA metrics mapped onto sports, with illustrative sample figures.  
   `analytics` `cli` `developer-tools` `dora-metrics` `fun` `python`
 - **[vibe-check-cli](https://github.com/brianpelow/vibe-check-cli)** - Analyzes the vibe of any GitHub repo - commit messages, PR titles, README tone - and delivers a brutally honest vibe report  
   `cli` `developer-tools` `fun` `github` `llm` `python`
@@ -131,6 +131,14 @@
 - **[brianpelow](https://github.com/brianpelow/brianpelow)** - GitHub profile
 - **[brianpelow.github.io](https://github.com/brianpelow/brianpelow.github.io)** - Live platform engineering intelligence dashboard  
   `dashboard` `fintech` `github-pages` `platform-engineering` `portfolio`
+
+## Uncategorized
+
+- **[agent-exam-readiness](https://github.com/brianpelow/agent-exam-readiness)** - Deterministic exam-readiness check for bank AI agents. Declared risk tiers, evidence gaps, no LLM.
+
+---
+
+> **Note:** the following repos are not yet in the category map and appear under Uncategorized: agent-exam-readiness. Add them to CATEGORIES in state.py to file them.
 
 ---
 

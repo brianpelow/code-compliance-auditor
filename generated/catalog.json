@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:08:53+00:00",
+  "generated_at": "2026-12-30T16:41:31+00:00",
   "category_order": [
     "Technology strategy",
     "Control plane and governance",
@@ -48,7 +48,7 @@
     },
     {
       "name": "DataPipelineAgent",
-      "blurb": "Agentic ETL orchestrator - monitors data sources, detects schema drift, and auto-heals pipelines",
+      "blurb": "Monitors data sources, detects schema drift and quality failures, and proposes the fix for each pipeline.",
       "category": "Agentic systems",
       "topics": [
         "agents",
@@ -64,7 +64,7 @@
     },
     {
       "name": "IncidentPilot",
-      "blurb": "Multi-agent incident response orchestrator - triage, escalation, runbook generation, and post-mortems with LangGraph",
+      "blurb": "Rule-based incident triage, routing, runbook lookup and post-mortem drafting, run as a chain of small agents.",
       "category": "Agentic systems",
       "topics": [
         "ai-agents",
@@ -125,6 +125,14 @@
         "tech-debt"
       ],
       "language": "Python",
+      "archived": false
+    },
+    {
+      "name": "agent-exam-readiness",
+      "blurb": "Deterministic exam-readiness check for bank AI agents. Declared risk tiers, evidence gaps, no LLM.",
+      "category": "Uncategorized",
+      "topics": [],
+      "language": "",
       "archived": false
     },
     {
@@ -195,7 +203,7 @@
     },
     {
       "name": "ai-regulation-tracker",
-      "blurb": "Nightly agent monitoring OCC, FCA, ECB, FFIEC, CFPB, and EU AI Act feeds for AI-relevant regulatory developments - published daily to GitHub Discussions",
+      "blurb": "Nightly agent that reads OCC, Federal Reserve, CFPB, FDIC, SEC, FCA and ECB feeds, plus EU AI Act news, and publishes a digest to GitHub Discussions.",
       "category": "Autonomous intelligence",
       "topics": [
         "ai-governance",
@@ -707,7 +715,7 @@
     },
     {
       "name": "sports-analytics-for-engineers",
-      "blurb": "DORA metrics for sports teams - deployment frequency, change failure rate, and MTTR applied to your favorite teams",
+      "blurb": "DORA metrics mapped onto sports, with illustrative sample figures.",
       "category": "Just for fun",
       "topics": [
         "analytics",

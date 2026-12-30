@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:07:18+00:00",
+  "generated_at": "2026-12-30T16:39:59+00:00",
   "scheduled_agents": 32,
   "ci_status": {
     "portfolio-assistant": "success",
@@ -12,43 +12,50 @@
     {
       "name": "BoardroomBrief",
       "grade": "A",
-      "score": 98,
-      "findings": 2,
+      "score": 99,
+      "findings": 1,
       "error": ""
     },
     {
       "name": "DataPipelineAgent",
       "grade": "A",
-      "score": 98,
-      "findings": 2,
+      "score": 99,
+      "findings": 1,
       "error": ""
     },
     {
       "name": "IncidentPilot",
       "grade": "A",
-      "score": 99,
-      "findings": 1,
+      "score": 100,
+      "findings": 0,
       "error": ""
     },
     {
       "name": "PlatformSLOBoard",
       "grade": "A",
-      "score": 98,
-      "findings": 2,
-      "error": ""
-    },
-    {
-      "name": "TeamHealthRadar",
-      "grade": "A",
       "score": 99,
       "findings": 1,
       "error": ""
     },
     {
+      "name": "TeamHealthRadar",
+      "grade": "A",
+      "score": 100,
+      "findings": 0,
+      "error": ""
+    },
+    {
       "name": "TechDebtLedger",
       "grade": "A",
-      "score": 97,
-      "findings": 3,
+      "score": 99,
+      "findings": 2,
+      "error": ""
+    },
+    {
+      "name": "agent-exam-readiness",
+      "grade": "C",
+      "score": 76,
+      "findings": 9,
       "error": ""
     },
     {
@@ -60,16 +67,16 @@
     },
     {
       "name": "ai-governance-framework",
-      "grade": "A",
-      "score": 93,
-      "findings": 2,
+      "grade": "B",
+      "score": 86,
+      "findings": 6,
       "error": ""
     },
     {
       "name": "ai-incident-war-room",
       "grade": "A",
-      "score": 97,
-      "findings": 1,
+      "score": 100,
+      "findings": 0,
       "error": ""
     },
     {
@@ -82,8 +89,8 @@
     {
       "name": "ai-regulation-tracker",
       "grade": "A",
-      "score": 96,
-      "findings": 3,
+      "score": 99,
+      "findings": 1,
       "error": ""
     },
     {
@@ -96,29 +103,29 @@
     {
       "name": "brianpelow.github.io",
       "grade": "A",
-      "score": 97,
-      "findings": 1,
+      "score": 100,
+      "findings": 0,
       "error": ""
     },
     {
       "name": "cab-automation",
       "grade": "A",
-      "score": 96,
-      "findings": 3,
+      "score": 100,
+      "findings": 0,
       "error": ""
     },
     {
       "name": "code-compliance-auditor",
       "grade": "A",
-      "score": 93,
-      "findings": 2,
+      "score": 99,
+      "findings": 1,
       "error": ""
     },
     {
       "name": "code-roast",
       "grade": "A",
-      "score": 94,
-      "findings": 3,
+      "score": 97,
+      "findings": 1,
       "error": ""
     },
     {
@@ -131,8 +138,8 @@
     {
       "name": "cto-interview-simulator",
       "grade": "A",
-      "score": 97,
-      "findings": 1,
+      "score": 100,
+      "findings": 0,
       "error": ""
     },
     {
@@ -144,9 +151,9 @@
     },
     {
       "name": "engineering-operating-model",
-      "grade": "A",
-      "score": 93,
-      "findings": 2,
+      "grade": "B",
+      "score": 86,
+      "findings": 6,
       "error": ""
     },
     {
@@ -160,35 +167,35 @@
       "name": "genai-trace-conformance",
       "grade": "A",
       "score": 99,
-      "findings": 1,
+      "findings": 2,
       "error": ""
     },
     {
       "name": "innersource-scorecard",
+      "grade": "A",
+      "score": 100,
+      "findings": 0,
+      "error": ""
+    },
+    {
+      "name": "integrated-strategy",
+      "grade": "A",
+      "score": 93,
+      "findings": 3,
+      "error": ""
+    },
+    {
+      "name": "mcp-compliance-grc",
       "grade": "A",
       "score": 99,
       "findings": 1,
       "error": ""
     },
     {
-      "name": "integrated-strategy",
-      "grade": "A",
-      "score": 97,
-      "findings": 1,
-      "error": ""
-    },
-    {
-      "name": "mcp-compliance-grc",
-      "grade": "A",
-      "score": 98,
-      "findings": 2,
-      "error": ""
-    },
-    {
       "name": "mcp-developer-portal",
       "grade": "A",
-      "score": 98,
-      "findings": 2,
+      "score": 100,
+      "findings": 0,
       "error": ""
     },
     {
@@ -201,15 +208,15 @@
     {
       "name": "mcp-governance-gateway",
       "grade": "A",
-      "score": 99,
-      "findings": 1,
+      "score": 96,
+      "findings": 3,
       "error": ""
     },
     {
       "name": "mcp-incident-intel",
       "grade": "A",
-      "score": 98,
-      "findings": 2,
+      "score": 100,
+      "findings": 0,
       "error": ""
     },
     {
@@ -222,8 +229,8 @@
     {
       "name": "orbit-platform",
       "grade": "A",
-      "score": 99,
-      "findings": 1,
+      "score": 100,
+      "findings": 0,
       "error": ""
     },
     {
@@ -236,43 +243,43 @@
     {
       "name": "platform-conductor",
       "grade": "A",
-      "score": 98,
-      "findings": 2,
-      "error": ""
-    },
-    {
-      "name": "platform-engineering-thesis",
-      "grade": "A",
-      "score": 93,
-      "findings": 2,
-      "error": ""
-    },
-    {
-      "name": "platform-maturity-assessment",
-      "grade": "A",
-      "score": 97,
-      "findings": 1,
-      "error": ""
-    },
-    {
-      "name": "platform-maturity-model",
-      "grade": "A",
       "score": 99,
       "findings": 1,
       "error": ""
     },
     {
+      "name": "platform-engineering-thesis",
+      "grade": "B",
+      "score": 86,
+      "findings": 6,
+      "error": ""
+    },
+    {
+      "name": "platform-maturity-assessment",
+      "grade": "A",
+      "score": 100,
+      "findings": 0,
+      "error": ""
+    },
+    {
+      "name": "platform-maturity-model",
+      "grade": "A",
+      "score": 100,
+      "findings": 0,
+      "error": ""
+    },
+    {
       "name": "portfolio-assistant",
       "grade": "A",
-      "score": 97,
-      "findings": 1,
+      "score": 100,
+      "findings": 0,
       "error": ""
     },
     {
       "name": "pr-autopilot",
       "grade": "A",
-      "score": 98,
-      "findings": 2,
+      "score": 100,
+      "findings": 0,
       "error": ""
     },
     {
@@ -285,43 +292,43 @@
     {
       "name": "repoforge",
       "grade": "A",
-      "score": 98,
-      "findings": 2,
+      "score": 99,
+      "findings": 1,
       "error": ""
     },
     {
       "name": "runbook-gen",
       "grade": "A",
-      "score": 99,
-      "findings": 1,
+      "score": 100,
+      "findings": 0,
       "error": ""
     },
     {
       "name": "service-catalog-sync",
       "grade": "A",
-      "score": 99,
-      "findings": 1,
+      "score": 100,
+      "findings": 0,
       "error": ""
     },
     {
       "name": "sports-analytics-for-engineers",
       "grade": "A",
-      "score": 98,
-      "findings": 2,
+      "score": 100,
+      "findings": 0,
       "error": ""
     },
     {
       "name": "vibe-check-cli",
       "grade": "A",
-      "score": 97,
-      "findings": 3,
+      "score": 99,
+      "findings": 1,
       "error": ""
     },
     {
       "name": "weekly-platform-intelligence",
       "grade": "A",
-      "score": 96,
-      "findings": 3,
+      "score": 99,
+      "findings": 1,
       "error": ""
     }
   ],

@@ -1,30 +1,20 @@
 # Compliance Audit: brianpelow/cab-automation
 
-**Grade:** A  |  **Score:** 96/100  |  **Date:** 2026-12-30
+**Grade:** A  |  **Score:** 100/100  |  **Date:** 2026-12-30
 
-brianpelow/cab-automation scores 96/100 (grade A) across security (97), compliance (93), and technical debt (97). No critical or high-severity findings were detected. The highest-priority item is: No architecture decision records.
+brianpelow/cab-automation scores 100/100 (grade A) across security (100), compliance (100), and technical debt (100). No critical or high-severity findings were detected.
 
 ## Scores
 
 | Agent | Score | Findings | Checks |
 |-------|-------|----------|--------|
-| SecurityAgent | 97/100 | 1 | 15 |
-| ComplianceAgent | 93/100 | 1 | 11 |
-| DebtAgent | 97/100 | 1 | 5 |
+| SecurityAgent | 100/100 | 0 | 15 |
+| ComplianceAgent | 100/100 | 0 | 15 |
+| DebtAgent | 100/100 | 0 | 5 |
 
 ## Findings
 
-| Severity | Rule | Title | Path |
-|----------|------|-------|------|
-| medium | CMP009 | No architecture decision records | `-` |
-| low | DBT004 | Deeply nested code | `src/cab/servicenow/client.py` |
-| low | SEC030 | No security policy | `-` |
-
-## Fix first
-
-1. **No architecture decision records** (medium) -- Add docs/adr/ and record significant decisions with context and consequences.
-2. **Deeply nested code** (low) -- Extract helpers or use early returns to flatten control flow.
-3. **No security policy** (low) -- Add SECURITY.md with a disclosure contact and response expectations.
+No findings.
 
 ---
 
