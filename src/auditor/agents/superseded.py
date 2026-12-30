@@ -97,6 +97,24 @@ TABLE: tuple[SupersededCitation, ...] = (
         replacement_pattern=_REG_B,
         source=CFPB_SOURCE,
     ),
+    SupersededCitation(
+        key="pci-dss-4-0",
+        label="PCI DSS v4.0",
+        pattern=re.compile(r"\bPCI[\s-]DSS\s+v?(?:3\.2(?:\.1)?|4\.0)(?!\.?\d)", re.IGNORECASE),
+        superseded_on="2024-12-31",
+        replaced_by="PCI DSS v4.0.1",
+        replacement_pattern=re.compile(r"\b4\.0\.1\b"),
+        source="https://www.pcisecuritystandards.org/document_library/",
+    ),
+    SupersededCitation(
+        key="iso-27001-2013",
+        label="ISO/IEC 27001:2013",
+        pattern=re.compile(r"\bISO(?:/IEC)?\s*27001:2013\b", re.IGNORECASE),
+        superseded_on="2025-10-31",
+        replaced_by="ISO/IEC 27001:2022, which renumbers the Annex A controls",
+        replacement_pattern=re.compile(r"\b27001:2022\b"),
+        source="https://www.iso.org/standard/27001",
+    ),
 )
 
 # Words that mark a line as describing the change rather than relying on the

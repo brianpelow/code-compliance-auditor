@@ -12,9 +12,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
 
-from auditor.catalog import collect, render_catalog  # noqa: E402
-from auditor.catalog_overrides import README_CATEGORY_ORDER  # noqa: E402
-from auditor.state import CATEGORY_ORDER  # noqa: E402
+from auditor.catalog import collect, render_catalog
+from auditor.catalog_overrides import README_CATEGORY_ORDER
+from auditor.state import CATEGORY_ORDER
 
 
 def main() -> int:

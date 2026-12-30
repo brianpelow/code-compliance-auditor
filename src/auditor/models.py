@@ -67,6 +67,8 @@ class RepoSnapshot:
     # Top-level Markdown documents, read only by the superseded-citation rule.
     # Kept apart from `files` so prose does not feed code and debt rules.
     docs: dict[str, str] = field(default_factory=dict)
+    # Workflow files, read only by the supply-chain rules.
+    workflows: dict[str, str] = field(default_factory=dict)
     default_branch: str = "main"
     description: str = ""
     topics: list[str] = field(default_factory=list)

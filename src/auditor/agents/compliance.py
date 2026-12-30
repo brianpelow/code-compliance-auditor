@@ -8,11 +8,14 @@ Only public standards are referenced. No organization-specific controls.
 
 from __future__ import annotations
 
-from auditor.models import AgentResult, Finding, RepoSnapshot, Severity, score_from_findings
+import re
+
 from auditor.agents.security import _is_rule_definition, _is_test_path
 from auditor.agents.superseded import BY_KEY as SUPERSEDED
 from auditor.agents.superseded import find_superseded
+from auditor.agents.supply_chain import check_supply_chain
 from auditor.licenses import identify as identify_license
+from auditor.models import AgentResult, Finding, RepoSnapshot, Severity, score_from_findings
 
 CI_DIR = ".github/workflows"
 
@@ -36,6 +39,7 @@ class ComplianceAgent:
         checks += self._check_adrs(snap, findings)
         checks += self._check_archived(snap, findings)
         checks += self._check_superseded_citations(snap, findings)
+        checks += check_supply_chain(snap, findings)
 
         return AgentResult(
             agent=self.name,
@@ -201,7 +205,9 @@ class ComplianceAgent:
 
     def _check_adrs(self, snap: RepoSnapshot, findings: list[Finding]) -> int:
         adrs = snap.find_paths(
-            lambda p: ("adr" in p.lower() or "decision" in p.lower()) and p.endswith(".md")
+            lambda p: re.search(r"(^|/)(adrs?|decisions?)/", p.lower()) is not None
+            and p.lower().endswith(".md")
+            and not p.lower().endswith(("/readme.md", "/index.md", "/template.md"))
         )
         if not adrs:
             findings.append(

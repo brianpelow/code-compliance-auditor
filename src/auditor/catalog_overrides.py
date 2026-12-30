@@ -12,6 +12,25 @@ from __future__ import annotations
 
 # repo name -> curated one-line blurb (overrides the GitHub description)
 BLURB_OVERRIDES: dict[str, str] = {
+    "image-governance-pipeline": (
+        "Reference design for policy-gated image builds: a service registry, Open "
+        "Policy Agent rules and a build validator that fail closed."
+    ),
+    "IncidentPilot": (
+        "Rule-based incident triage, routing, runbook lookup and post-mortem "
+        "drafting, run as a chain of small agents."
+    ),
+    "DataPipelineAgent": (
+        "Monitors data sources, detects schema drift and quality failures, and "
+        "proposes the fix for each pipeline."
+    ),
+    "sports-analytics-for-engineers": (
+        "DORA metrics mapped onto sports, with illustrative sample figures."
+    ),
+    "ai-regulation-tracker": (
+        "Nightly agent that reads OCC, Federal Reserve, CFPB, FDIC, SEC, FCA and ECB "
+        "feeds, plus EU AI Act news, and publishes a digest to GitHub Discussions."
+    ),
     "genai-trace-conformance": (
         "Deterministic conformance validator for GenAI/agent telemetry. Checks "
         "real OTLP traces against the OpenTelemetry GenAI semantic conventions: "

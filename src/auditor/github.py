@@ -49,6 +49,7 @@ KEY_FILES = [
 
 MAX_SOURCE_FILES = 25
 MAX_DOC_FILES = 15
+MAX_WORKFLOW_FILES = 20
 SOURCE_SUFFIXES = (".py", ".js", ".ts", ".go", ".rb", ".java")
 
 SKIP_DIR_PARTS = (
@@ -145,6 +146,14 @@ def fetch_snapshot(owner: str, name: str, timeout: float = 20.0) -> RepoSnapshot
         for path in wanted:
             snap.files[path] = _fetch_file(raw, owner, name, snap.default_branch, path)
 
+        workflows = sorted(
+            p
+            for p in snap.paths
+            if p.startswith(".github/workflows/") and p.endswith((".yml", ".yaml"))
+        )
+        for path in workflows[:MAX_WORKFLOW_FILES]:
+            snap.workflows[path] = _fetch_file(raw, owner, name, snap.default_branch, path)
+
         # Top-level Markdown, for the superseded-citation rule. Archived copies
         # (for example versions/) are deliberately not read.
         doc_paths = sorted(
@@ -183,8 +192,7 @@ def parse_repo_arg(value: str) -> tuple[str, str]:
     if cleaned.startswith("http"):
         parts = [p for p in cleaned.split("/") if p]
         cleaned = "/".join(parts[-2:])
-    if cleaned.endswith(".git"):
-        cleaned = cleaned[: -len(".git")]
+    cleaned = cleaned.removesuffix(".git")
     if "/" not in cleaned:
         raise ValueError(f"Expected owner/name, got: {value}")
     owner, _, name = cleaned.partition("/")

@@ -1,6 +1,9 @@
 """Audit every public repo in the portfolio."""
-import subprocess, sys, json
+import json
+import subprocess
+import sys
 from pathlib import Path
+
 sys.path.insert(0, str(Path(__file__).parent / "src"))
 
 from auditor.orchestrator import audit_repo
@@ -8,7 +11,7 @@ from auditor.orchestrator import audit_repo
 out = subprocess.run(
     ["gh", "repo", "list", "brianpelow", "--limit", "100",
      "--visibility", "public", "--json", "name"],
-    capture_output=True, text=True, shell=True,
+    capture_output=True, text=True, check=True,
 )
 repos = sorted(r["name"] for r in json.loads(out.stdout))
 print(f"Auditing {len(repos)} repositories\n")
