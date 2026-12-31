@@ -1,6 +1,6 @@
 # Portfolio State
 
-**Generated:** 2026-12-30T17:26:05+00:00
+**Generated:** 2026-12-31T09:59:24+00:00
 **Source:** live GitHub API and code-compliance-auditor
 
 This file is machine-generated on a nightly schedule. Do not edit it by hand;
@@ -14,8 +14,8 @@ which is why it cannot drift the way a hand-maintained document does.
 | Metric | Value |
 |--------|-------|
 | Public repos | 46 |
-| Scheduled agents | 32 |
-| Audit average | 99.1/100 |
+| Scheduled agents | 34 |
+| Audit average | 99.2/100 |
 | Grade distribution | 46 A |
 | Live surfaces healthy | 5 of 5 checked |
 | Repos below B | 0 |
@@ -40,7 +40,7 @@ no repo below grade B, all CI green.
 
 | Repo | Grade | Score | Findings |
 |------|-------|-------|----------|
-| agent-exam-readiness | A | 97 | 4 |
+| agent-exam-readiness | A | 99 | 2 |
 | cab-automation | A | 100 | 0 |
 | code-compliance-auditor | A | 99 | 1 |
 | compliance-chaos-engineer | A | 100 | 0 |

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T17:26:05+00:00",
-  "scheduled_agents": 32,
+  "generated_at": "2026-12-31T09:59:24+00:00",
+  "scheduled_agents": 34,
   "ci_status": {
     "portfolio-assistant": "success",
     "cto-interview-simulator": "success",
@@ -54,8 +54,8 @@
     {
       "name": "agent-exam-readiness",
       "grade": "A",
-      "score": 97,
-      "findings": 4,
+      "score": 99,
+      "findings": 2,
       "error": ""
     },
     {
